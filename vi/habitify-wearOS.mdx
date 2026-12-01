@@ -1,0 +1,164 @@
+---
+title: "Habitify WearOS"
+---
+
+Ứng dụng Habitify dành cho Wear OS giúp bạn xem thói quen, ghi nhận tiến trình, bỏ qua hoặc đánh dấu thất bại một thói quen, thêm ghi chú và nhận lời nhắc ngay trên cổ tay mà không cần lấy điện thoại ra. Bạn cũng có thể thêm Habitify vào mặt đồng hồ dưới dạng tiện ích (complication) và dùng Thẻ thông tin (Tile) Habitify để xem thói quen sắp tới chỉ với một lần vuốt.
+
+Bài viết này giới thiệu mọi tính năng của ứng dụng Wear OS. Nếu có gì đó không hoạt động, hãy xem phần [Câu hỏi thường gặp](#câu-hỏi-thường-gặp).
+
+## Bắt đầu
+
+Trước khi bắt đầu, hãy kiểm tra rằng:
+
+- Đồng hồ Wear OS của bạn đã được ghép đôi với điện thoại Android.
+- Cả điện thoại và đồng hồ đều có kết nối internet.
+
+Sau đó:
+
+1. **Trên điện thoại Android**, cài đặt Habitify và đăng nhập vào tài khoản của bạn.
+2. **Trên đồng hồ Wear OS**, cài đặt Habitify và mở ứng dụng, sau đó chọn đúng phương thức đăng nhập mà tài khoản của bạn đang sử dụng.
+3. Ứng dụng trên đồng hồ sẽ yêu cầu bạn mở Habitify trên điện thoại. Hãy giữ ứng dụng mở trên cả đồng hồ và điện thoại trong khi đồng bộ. Lần đồng bộ đầu tiên thường hoàn tất trong chưa đầy một phút.
+
+## Danh sách thói quen
+
+{/* screenshot: watch_media_2026-12-01_14_34_20.png and watch_media_2026-12-01_14_34_29.png */}
+
+![Wear OS Lists](/images/WearOS-Lists.png "Wear OS Lists")
+
+Màn hình đầu tiên có tiêu đề **Hôm nay**. Màn hình này hiển thị các danh sách của bạn:
+
+1. **Tất cả thói quen:** tất cả thói quen của bạn.
+2. **Thời gian trong ngày:** danh sách theo một thời điểm trong ngày, chẳng hạn **Chiều**.
+3. **Nhóm:** mỗi nhóm tùy chỉnh của bạn có một danh sách riêng, chẳng hạn **Sức khỏe**, **Trí não** và **Nhà cửa**.
+
+Mỗi danh sách có màu sắc và biểu tượng riêng, kèm một con số ở bên phải. Chạm vào một danh sách để xem các thói quen trong đó.
+
+## Thói quen trong một danh sách
+
+{/* screenshots: watch_media_2026-12-01_14_35_41.png, watch_media_2026-12-01_14_36_18.png, watch_media_2026-12-01_14_36_26.png */}
+
+Mở một danh sách để xem các thói quen trong đó. Mỗi hàng hiển thị tên thói quen và tiến trình của bạn so với mục tiêu. Phần tô màu trên hàng cho biết bạn đã tiến gần đến mục tiêu đến đâu.
+
+![Wear OS Habitsin List](/images/WearOS-HabitsinList.png "Wear OS Habitsin List")
+
+Thói quen của bạn được nhóm thành các mục dựa trên loại mục tiêu, giống hệt như trên điện thoại:
+
+1. **Thói quen tốt cần làm:** Các thói quen tốt hằng ngày được hiển thị đầu tiên.
+2. **Thói quen tiêu cực:** Các thói quen bạn muốn bỏ và các thói quen có giới hạn hằng ngày.
+3. **Tuần này, Tháng này, Năm nay:** Các thói quen tốt hoặc xấu có mục tiêu theo tuần, tháng hoặc năm sẽ xuất hiện ở một trong các mục này.
+
+Sau khi bạn check-in một thói quen, thói quen đó sẽ chuyển sang một mục dựa trên trạng thái:
+
+1. **Thành công:** Các thói quen tốt được đánh dấu hoàn thành và các thói quen tiêu cực được đánh dấu thành công.
+2. **Bỏ qua:** Các thói quen được đánh dấu bỏ qua.
+3. **Thất bại:** Các thói quen tốt được đánh dấu thất bại và các thói quen tiêu cực được đánh dấu là đã sa ngã.
+
+## Ghi nhận tiến trình cho một thói quen
+
+{/* screenshots: watch_media_2026-12-01_14_36_33.png, watch_media_2026-12-01_14_36_45.png, watch_media_2026-12-01_14_36_54.png */}
+
+Bạn có thể check-in thói quen trực tiếp trên đồng hồ.
+
+1. Mở Habitify trên đồng hồ.
+2. Chạm vào thói quen bạn muốn check-in.
+3. Ở đầu màn hình thói quen, bạn sẽ thấy tên thói quen và thanh tiến trình.
+4. Trong mục **Nhập nhanh**, chạm vào một nút để cộng lượng tương ứng vào tiến trình hôm nay:
+   ![Wear OS Log Progress](/images/WearOS-LogProgress.png "Wear OS Log Progress")
+   1. Nút đầu tiên cộng phần còn thiếu để đạt mục tiêu.
+   2. Các nút tiếp theo cộng một lượng cố định do ứng dụng tự động gợi ý dựa trên thói quen và mục tiêu của bạn.
+   3. Chạm **\+ Khác…** để ghi nhận một giá trị khác.
+
+<Note>
+  Để các lần check-in được đồng bộ với ứng dụng trên điện thoại, cả đồng hồ và điện thoại đều phải có kết nối internet.
+</Note>
+
+## Thao tác trên một thói quen
+
+{/* screenshots: watch_media_2026-12-01_14_37_00.png and watch_media_2026-12-01_14_37_06.png */}
+
+1. Mở thói quen.
+2. Cuộn xuống mục **Hành động**.
+3. Chọn một trong các thao tác sau:
+   ![Wear OS Actions](/images/WearOS-Actions.png "Wear OS Actions")
+   1. **Đánh dấu là Bỏ Qua:** bỏ qua thói quen trong hôm nay.
+   2. **Đánh dấu là Thất bại:** đánh dấu thói quen là thất bại trong hôm nay.
+   3. **Thêm ghi chú:** thêm ghi chú cho thói quen.
+   4. **Reset Today logs:** đặt lại các lần ghi nhận bạn đã thêm trong hôm nay.
+
+## Tiện ích mặt đồng hồ (Complication)
+
+Tiện ích (complication) hiển thị Habitify trên mặt đồng hồ, giúp bạn xem nhanh tiến trình chỉ trong một cái liếc mắt.
+
+Để thêm tiện ích:
+
+1. Nhấn giữ mặt đồng hồ hiện tại cho đến khi vào chế độ chỉnh sửa.
+2. Chạm **Chỉnh sửa** hoặc biểu tượng bút chì.
+3. Vuốt sang trái hoặc phải đến màn hình **Tiện ích**.
+4. Chạm vào vị trí bạn muốn thêm Habitify.
+5. Cuộn qua danh sách ứng dụng và chọn **Habitify**.
+6. Nhấn núm xoay hoặc nút chính để lưu và thoát.
+
+## Thẻ thông tin Habitify (Tile)
+
+Thẻ thông tin Habitify cho bạn xem chi tiết về thói quen, nhờ đó bạn biết việc tiếp theo trong lịch trình mà không cần mở ứng dụng.
+
+### Thẻ thông tin hiển thị gì
+
+1. **Trạng thái sắp tới:** thói quen được lên lịch cho bây giờ hoặc tiếp theo.
+2. **Chi tiết thói quen:** tên thói quen, thời gian nhắc nhở sắp tới và mục tiêu của thói quen.
+3. **Tiến trình:** thanh tiến trình cho biết bạn đã thực hiện thói quen này được bao nhiêu.
+4. **Thói quen còn lại:** một chỉ báo nhỏ ở phía dưới, cho biết còn bao nhiêu thói quen khác trong ngày.
+
+### Cách thêm Thẻ thông tin
+
+Dùng ứng dụng đồng hành trên điện thoại Android để thêm Thẻ thông tin.
+
+- Đánh thức màn hình đồng hồ nếu màn hình đang mờ.
+- Vuốt từ phải sang trái để xem một thẻ thông tin (nhấn giữ mặt đồng hồ chính sẽ chỉnh sửa mặt đồng hồ thay vì thẻ).
+- Chạm và giữ màn hình thẻ thông tin để vào chế độ chỉnh sửa.
+- Vuốt sang trái đến tùy chọn cuối cùng rồi chạm **Thêm thẻ thông tin** hoặc biểu tượng **\+**.
+- Cuộn để tìm thẻ thông tin Habitify, rồi chạm để thêm.
+
+Giờ đây, trên mặt đồng hồ, hãy vuốt sang trái để tìm thẻ thông tin Habitify và xem thanh tiến trình của thói quen hiện tại.
+
+Để check-in, ghi nhận tiến trình hoặc xem phần còn lại của danh sách, chạm vào bất kỳ đâu trên Thẻ thông tin để mở ứng dụng Habitify.
+
+## Thẻ thông tin hay tiện ích?
+
+|  | Thẻ thông tin | Tiện ích |
+| :-- | :-- | :-- |
+| Phù hợp nhất để | Tập trung vào thói quen bạn đang thực hiện | Kiểm tra tình trạng chung trong lúc xem giờ |
+| Bạn thấy gì | Tên thói quen, thời gian, thời lượng và một thanh tiến trình lớn | Một con số đơn giản, chẳng hạn còn 3, hoặc một biểu tượng nhỏ |
+| Khi chạm | Mở ứng dụng để ghi nhận tiến trình | Mở ứng dụng để xem danh sách |
+| Cách tìm | Vuốt sang trái từ mặt đồng hồ | Nhìn vào mặt đồng hồ |
+
+## Câu hỏi thường gặp
+
+<Accordion title="**Ứng dụng cứ tải mãi, hoặc thói quen không tải được trên đồng hồ. Tôi nên làm gì?**">
+  1. Kiểm tra xem cả điện thoại và đồng hồ đều đang trực tuyến. Trên điện thoại, mở một trình duyệt web. Trên đồng hồ, tìm biểu tượng Wi-Fi hoặc trạng thái đã kết nối trong phần cài đặt.
+  2. Nếu vẫn không được, hãy gỡ cài đặt Habitify khỏi điện thoại. Thao tác này cũng gỡ ứng dụng khỏi đồng hồ. Sau đó cài đặt lại và làm theo các bước trong phần [Bắt đầu](#bắt-đầu).
+</Accordion>
+
+<Accordion title="**Các lần check-in trên đồng hồ không hiển thị trên điện thoại. Tại sao?**">
+  Cả đồng hồ và điện thoại đều phải có kết nối internet để đồng bộ các lần check-in. Hãy kiểm tra cả hai kết nối, sau đó mở Habitify trên điện thoại.
+</Accordion>
+
+<Accordion title="**Tại sao tôi không thể bỏ qua, đánh dấu thất bại hoặc hoàn thành một phần thói quen từ thông báo?**">
+  Thông báo chỉ hỗ trợ đánh dấu thói quen là hoàn thành. Để ghi nhận tiến trình một phần, bỏ qua hoặc đánh dấu thất bại, hãy mở thói quen trong ứng dụng trên đồng hồ, hoặc chạm vào thông báo để mở thói quen trên điện thoại.
+</Accordion>
+
+<Accordion title="**Tiện ích không hiển thị sau khi tôi thêm. Làm sao để khắc phục?**">
+  1. Trên mặt đồng hồ, vuốt sang một mặt đồng hồ hoàn toàn khác.
+  2. Chờ một lát.
+  3. Vuốt trở lại mặt đồng hồ mà bạn đã thêm tiện ích Habitify.
+
+  Thao tác này làm mới dữ liệu và giúp tiện ích hoạt động.
+</Accordion>
+
+<Accordion title="**Tôi có thể check-in thói quen từ Thẻ thông tin không?**">
+  Không. Thẻ thông tin chỉ dùng để xem. Chạm vào bất kỳ đâu trên thẻ để mở ứng dụng Habitify, nơi bạn có thể ghi nhận tiến trình hoặc xem phần còn lại của danh sách.
+</Accordion>
+
+<Accordion title="**Tôi có thể ghi nhận một giá trị không có trong Nhập nhanh không?**">
+  Có. Trên màn hình thói quen, chạm **\+ Khác…** trong mục **Nhập nhanh**, rồi nhập giá trị.
+</Accordion>

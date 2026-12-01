@@ -159,7 +159,8 @@
                   "pt-BR/widget",
                   "pt-BR/task",
                   "pt-BR/timer",
-                  "pt-BR/habitify-watchOS"
+                  "pt-BR/habitify-watchOS",
+                  "pt-BR/habitify-wearOS"
                 ]
               },
               {
@@ -264,7 +265,8 @@
                   "ja/widget",
                   "ja/task",
                   "ja/timer",
-                  "ja/habitify-watchOS"
+                  "ja/habitify-watchOS",
+                  "ja/habitify-wearOS"
                 ]
               },
               {
@@ -364,7 +366,8 @@
                   "es/widget",
                   "es/task",
                   "es/timer",
-                  "es/habitify-watchOS"
+                  "es/habitify-watchOS",
+                  "es/habitify-wearOS"
                 ]
               },
               {
@@ -464,7 +467,8 @@
                   "vi/widget",
                   "vi/task",
                   "vi/timer",
-                  "vi/habitify-watchOS"
+                  "vi/habitify-watchOS",
+                  "vi/habitify-wearOS"
                 ]
               },
               {
@@ -568,7 +572,8 @@
                   "ru/widget",
                   "ru/task",
                   "ru/timer",
-                  "ru/habitify-watchOS"
+                  "ru/habitify-watchOS",
+                  "ru/habitify-wearOS"
                 ]
               },
               {
@@ -672,7 +677,8 @@
                   "fr/widget",
                   "fr/task",
                   "fr/timer",
-                  "fr/habitify-watchOS"
+                  "fr/habitify-watchOS",
+                  "fr/habitify-wearOS"
                 ]
               },
               {
@@ -776,7 +782,8 @@
                   "ko/widget",
                   "ko/task",
                   "ko/timer",
-                  "ko/habitify-watchOS"
+                  "ko/habitify-watchOS",
+                  "ko/habitify-wearOS"
                 ]
               },
               {
@@ -880,7 +887,8 @@
                   "pl/widget",
                   "pl/task",
                   "pl/timer",
-                  "pl/habitify-watchOS"
+                  "pl/habitify-watchOS",
+                  "pl/habitify-wearOS"
                 ]
               },
               {
@@ -984,7 +992,8 @@
                   "it/widget",
                   "it/task",
                   "it/timer",
-                  "it/habitify-watchOS"
+                  "it/habitify-watchOS",
+                  "it/habitify-wearOS"
                 ]
               },
               {
@@ -1088,7 +1097,8 @@
                   "de/widget",
                   "de/task",
                   "de/timer",
-                  "de/habitify-watchOS"
+                  "de/habitify-watchOS",
+                  "de/habitify-wearOS"
                 ]
               },
               {

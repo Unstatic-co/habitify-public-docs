@@ -1,0 +1,164 @@
+---
+title: "Habitify WearOS"
+---
+
+L'application Habitify pour Wear OS vous permet de consulter vos habitudes, d'enregistrer votre progression, d'ignorer une habitude ou de la marquer comme échouée, d'ajouter une note et de recevoir des rappels au poignet, sans sortir votre téléphone. Vous pouvez aussi ajouter Habitify à votre cadran sous forme de complication et utiliser la carte Habitify pour voir votre prochaine habitude d'un simple balayage.
+
+Cet article présente toutes les fonctionnalités de l'application Wear OS. Si quelque chose ne fonctionne pas, consultez la [FAQ](#faq).
+
+## Premiers pas
+
+Avant de commencer, vérifiez les points suivants :
+
+- Votre montre Wear OS est associée à votre téléphone Android.
+- Votre téléphone et votre montre disposent tous deux d'une connexion Internet active.
+
+Ensuite :
+
+1. **Sur votre téléphone Android**, installez Habitify et connectez-vous à votre compte.
+2. **Sur votre montre Wear OS**, installez Habitify et ouvrez l'application, puis choisissez exactement la même méthode de connexion que celle de votre compte.
+3. L'application de la montre vous demande d'ouvrir Habitify sur votre téléphone. Laissez l'application ouverte sur la montre et sur le téléphone pendant la synchronisation. La première synchronisation prend généralement moins d'une minute.
+
+## Listes d'habitudes
+
+{/* screenshot: watch_media_2026-12-01_14_34_20.png and watch_media_2026-12-01_14_34_29.png */}
+
+![Wear OS Lists](/images/WearOS-Lists.png "Wear OS Lists")
+
+Le premier écran s'intitule **Aujourd’hui**. Il affiche vos listes :
+
+1. **Toutes :** toutes vos habitudes.
+2. **Moment de la journée :** une liste pour un moment de la journée, par exemple **Après-midi**.
+3. **Groupes :** une liste pour chacun de vos groupes personnalisés, par exemple **Santé**, **Esprit** et **Maison**.
+
+Chaque liste a sa propre couleur et sa propre icône, avec un nombre à droite. Touchez une liste pour voir les habitudes qu'elle contient.
+
+## Habitudes d'une liste
+
+{/* screenshots: watch_media_2026-12-01_14_35_41.png, watch_media_2026-12-01_14_36_18.png, watch_media_2026-12-01_14_36_26.png */}
+
+Ouvrez une liste pour voir ses habitudes. Chaque ligne affiche le nom de l'habitude et votre progression vers l'objectif. Le remplissage coloré de la ligne indique à quel point vous êtes proche d'atteindre l'objectif.
+
+![Wear OS Habitsin List](/images/WearOS-HabitsinList.png "Wear OS Habitsin List")
+
+Vos habitudes sont regroupées en sections selon leur type d'objectif, exactement comme sur votre téléphone :
+
+1. **Bonnes habitudes à faire :** Vos bonnes habitudes quotidiennes apparaissent en premier.
+2. **Habitudes négatives :** Les habitudes que vous voulez arrêter et celles qui ont une limite quotidienne.
+3. **Cette semaine, Ce mois, Cette année :** Les bonnes ou mauvaises habitudes avec un objectif hebdomadaire, mensuel ou annuel apparaissent dans l'une de ces sections.
+
+Une fois que vous avez validé une habitude, elle passe dans une section selon son statut :
+
+1. **Succès :** Les bonnes habitudes marquées comme terminées et les habitudes négatives marquées comme réussies.
+2. **Ignorés :** Les habitudes marquées comme ignorées.
+3. **échecs :** Les bonnes habitudes marquées comme échouées et les habitudes négatives marquées comme rechutes.
+
+## Enregistrer la progression d'une habitude
+
+{/* screenshots: watch_media_2026-12-01_14_36_33.png, watch_media_2026-12-01_14_36_45.png, watch_media_2026-12-01_14_36_54.png */}
+
+Vous pouvez valider vos habitudes directement sur la montre.
+
+1. Ouvrez Habitify sur votre montre.
+2. Touchez l'habitude que vous voulez valider.
+3. En haut de l'écran de l'habitude, vous voyez son nom et une barre de progression.
+4. Sous **Enregistre rapides**, touchez un bouton pour ajouter cette quantité à la progression du jour :
+   ![Wear OS Log Progress](/images/WearOS-LogProgress.png "Wear OS Log Progress")
+   1. Le premier bouton ajoute la quantité restante pour atteindre votre objectif.
+   2. Les boutons suivants ajoutent une quantité définie, suggérée automatiquement par l'application en fonction de votre habitude et de votre objectif.
+   3. Touchez **\+ Autre...** pour enregistrer une autre valeur.
+
+<Note>
+  Pour que vos validations se synchronisent avec l'application du téléphone, votre montre et votre téléphone doivent tous deux disposer d'une connexion Internet active.
+</Note>
+
+## Actions sur une habitude
+
+{/* screenshots: watch_media_2026-12-01_14_37_00.png and watch_media_2026-12-01_14_37_06.png */}
+
+1. Ouvrez l'habitude.
+2. Faites défiler jusqu'à **Actions**.
+3. Choisissez l'une des options suivantes :
+   ![Wear OS Actions](/images/WearOS-Actions.png "Wear OS Actions")
+   1. **Marquer comme ignoré :** ignore l'habitude pour aujourd'hui.
+   2. **Marquer comme échec :** marque l'habitude comme échouée pour aujourd'hui.
+   3. **Ajouter Note :** ajoute une note à l'habitude.
+   4. **Reset Today logs :** réinitialise les enregistrements ajoutés aujourd'hui.
+
+## Complications
+
+Une complication affiche Habitify sur votre cadran, pour que vous puissiez voir votre progression d'un coup d'œil.
+
+Pour ajouter la complication :
+
+1. Appuyez de manière prolongée sur votre cadran actuel jusqu'à ce qu'il passe en mode édition.
+2. Touchez **Modifier** ou l'icône en forme de crayon.
+3. Balayez vers la gauche ou la droite jusqu'à l'écran **Complications**.
+4. Touchez l'emplacement où vous voulez ajouter Habitify.
+5. Faites défiler la liste des applications et sélectionnez **Habitify**.
+6. Appuyez sur la couronne ou le bouton principal pour enregistrer et quitter.
+
+## Carte Habitify
+
+La carte Habitify vous offre une vue détaillée de votre habitude, pour que vous sachiez ce qui vient ensuite dans votre programme sans ouvrir l'application.
+
+### Ce qu'affiche la carte
+
+1. **Statut à venir :** l'habitude prévue maintenant ou la suivante.
+2. **Détails de l'habitude :** le nom de l'habitude, l'heure de son prochain rappel et son objectif.
+3. **Progression :** une barre de progression qui indique où vous en êtes dans cette habitude.
+4. **Habitudes restantes :** un petit indicateur en bas, qui indique combien d'autres habitudes il vous reste pour la journée.
+
+### Comment ajouter la carte
+
+Utilisez l'application associée sur votre téléphone Android pour ajouter la carte.
+
+- Réactivez l'écran de la montre s'il est assombri.
+- Balayez de droite à gauche pour afficher une carte (un appui prolongé sur le cadran principal modifie le cadran à la place).
+- Appuyez de manière prolongée sur l'écran de la carte pour passer en mode édition.
+- Balayez vers la gauche jusqu'à la dernière option, puis touchez **Ajouter une carte** ou l'icône **\+**.
+- Faites défiler pour trouver la carte Habitify, puis touchez-la pour l'ajouter.
+
+Désormais, sur votre cadran, balayez vers la gauche pour trouver la carte Habitify et consulter la barre de progression de votre habitude en cours.
+
+Pour valider, enregistrer votre progression ou voir le reste de votre liste, touchez n'importe où sur la carte pour ouvrir l'application Habitify.
+
+## Carte ou complication ?
+
+|  | Carte | Complication |
+| :-- | :-- | :-- |
+| Idéale pour | Se concentrer sur l'habitude en cours | Vérifier votre statut général en regardant l'heure |
+| Ce que vous voyez | Nom de l'habitude, heure, durée et une grande barre de progression | Un simple nombre, comme « 3 restantes », ou une petite icône |
+| Au toucher | Ouvre l'application pour enregistrer votre progression | Ouvre l'application pour voir votre liste |
+| Où la trouver | Balayez vers la gauche depuis le cadran | Regardez le cadran |
+
+## FAQ
+
+<Accordion title="**L'application reste bloquée sur le chargement, ou mes habitudes ne se chargent pas sur la montre. Que faire ?**">
+  1. Vérifiez que votre téléphone et votre montre sont tous deux en ligne. Sur votre téléphone, ouvrez un navigateur web. Sur votre montre, cherchez le symbole Wi-Fi ou un statut connecté dans les paramètres.
+  2. Si cela ne fonctionne toujours pas, désinstallez Habitify de votre téléphone. Cela le supprime aussi de votre montre. Réinstallez-le ensuite et suivez les étapes de [Premiers pas](#premiers-pas).
+</Accordion>
+
+<Accordion title="**Mes validations sur la montre n'apparaissent pas sur mon téléphone. Pourquoi ?**">
+  Votre montre et votre téléphone doivent tous deux disposer d'une connexion Internet active pour que les validations se synchronisent. Vérifiez les deux connexions, puis ouvrez Habitify sur votre téléphone.
+</Accordion>
+
+<Accordion title="**Pourquoi ne puis-je pas ignorer, marquer comme échouée ou terminer partiellement une habitude depuis une notification ?**">
+  Les notifications permettent uniquement de marquer une habitude comme terminée. Pour une progression partielle, ignorer ou marquer comme échouée, ouvrez l'habitude dans l'application de votre montre, ou touchez la notification pour l'ouvrir sur votre téléphone.
+</Accordion>
+
+<Accordion title="**La complication ne s'affiche pas après l'avoir ajoutée. Comment résoudre le problème ?**">
+  1. Sur votre cadran, balayez vers un cadran complètement différent.
+  2. Patientez un instant.
+  3. Revenez au cadran sur lequel vous avez ajouté la complication Habitify.
+
+  Cela actualise les données et permet à la complication de fonctionner.
+</Accordion>
+
+<Accordion title="**Puis-je valider une habitude depuis la carte ?**">
+  Non. La carte sert uniquement à l'affichage. Touchez n'importe où dessus pour ouvrir l'application Habitify, où vous pouvez enregistrer votre progression ou voir le reste de votre liste.
+</Accordion>
+
+<Accordion title="**Puis-je enregistrer une valeur qui ne figure pas dans Enregistre rapides ?**">
+  Oui. Sur l'écran de l'habitude, touchez **\+ Autre...** sous **Enregistre rapides**, puis saisissez la valeur.
+</Accordion>
