@@ -57,7 +57,8 @@
                   "widget",
                   "task",
                   "timer",
-                  "habitify-watchOS"
+                  "habitify-watchOS",
+                  "wear-os-app"
                 ]
               },
               {
