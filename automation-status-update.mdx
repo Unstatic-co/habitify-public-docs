@@ -20,11 +20,11 @@ A few limits are worth understanding so the automation behaves the way you expec
 
 <Tabs>
   <Tab title=" iOS">
-    ![Automation I OS](/images/Automation-iOS.png "Automation I OS")
-
     1. In Habitify app, go to the **Settings**.
     2. Under **Integration**, open the **Automation** section.
+       ![Status Update](/images/Status-update.png "Status Update")
     3. In Automation's settings screen, switch the toggle button to **ON**.
+       ![Status Update Setup](/images/Status-update-setup.png "Status Update Setup")
     4. In **Scheduled Time**, tap on the time and adjust to the one you prefer.
     5. In **Mark Unlogged Habits As**, choose what unlogged habits should become:
        - **Skipped**: you intentionally chose not to do it for a valid reason.
@@ -46,3 +46,11 @@ A few limits are worth understanding so the automation behaves the way you expec
     7. Once everything is set, tap **←** in the top right corner to save and return.
   </Tab>
 </Tabs>
+
+## **FAQs**
+
+<Accordion title="**Why does Status Update mark my habits for the current day right when the day begins?**">
+  Status Update works on the current day only. It doesn't support applying to a date in the past, so when it runs early in the day, it applies to today's habits before you've had time to complete them.
+
+  The best way to avoid this is to set Status Update to run at 11:59 PM every day. That way, you have the whole day to complete your habits before the status is applied.
+</Accordion>

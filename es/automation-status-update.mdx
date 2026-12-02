@@ -20,11 +20,11 @@ Conviene comprender algunos límites para que la automatización se comporte com
 
 <Tabs>
   <Tab title=" iOS">
-    ![Automatización en iOS](/images/Automation-iOS.png "Automatización en iOS")
-
     1. En la aplicación Habitify, ve a **Configuración**.
     2. En **Integración**, abre la sección **Automatización**.
+       ![Status Update](/images/Status-update-5.png "Status Update")
     3. En la pantalla de ajustes de Automatización, pon el interruptor en **ACTIVADO**.
+       ![Status Update Setup](/images/Status-update-setup-4.png "Status Update Setup")
     4. En **Hora programada**, toca la hora y ajústala a la que prefieras.
     5. En **Marcar hábitos no registrados como**, elige en qué deben convertirse los hábitos sin registros:
        - **Omitido**: decidiste intencionadamente no realizarlo por un motivo válido.
@@ -46,3 +46,13 @@ Conviene comprender algunos límites para que la automatización se comporte com
     7. Cuando todo esté configurado, toca **←** en la esquina superior derecha para guardar y volver.
   </Tab>
 </Tabs>
+
+## Preguntas frecuentes
+
+<AccordionGroup>
+  <Accordion title="**¿Por qué la Actualización de estado marca mis hábitos del día actual justo cuando empieza el día?**">
+    La Actualización de estado solo funciona para el día actual. No admite aplicarse a una fecha pasada, por lo que, cuando se ejecuta a primera hora del día, se aplica a los hábitos de hoy antes de que hayas tenido tiempo de completarlos.
+
+    La mejor forma de evitarlo es configurar la Actualización de estado para que se ejecute a las 11:59 PM todos los días. Así tendrás todo el día para completar tus hábitos antes de que se aplique el estado.
+  </Accordion>
+</AccordionGroup>
