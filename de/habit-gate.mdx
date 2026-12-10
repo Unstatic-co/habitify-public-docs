@@ -7,156 +7,293 @@ Habit Gate blockiert ausgewählte Apps und Websites, bis du eine Gewohnheit abge
 
 <iframe src="https://www.youtube.com/embed/6WWm0HKVGqs" title="YouTube video player" frameborder="0" className="w-full aspect-video rounded-xl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen />
 
-## Schnelleinrichtung
+<Tabs>
+  <Tab title="iOS">
+    ## Schnelleinrichtung
 
-So richtest du Habit Gate für eine Gewohnheit ein:
+    So richtest du Habit Gate für eine Gewohnheit ein:
 
-- Tippe auf der Detailseite der Gewohnheit auf **Habit Gate**.
-- Aktiviere es mit **Apps und Websites blockieren**.
-- Füge unter **Apps und Websites** die zu blockierenden Apps und/oder Websites hinzu.
-- Wähle eine Bestätigungsmethode, mit der der Abschluss verifiziert und die Apps beziehungsweise Websites entsperrt werden.
-- Wähle unter **Umgehungsrichtlinie**, wie streng Blockierung und Bestätigung sein sollen.
-- Lege unter **Nach der Bestätigung** fest, was Habitify nach erfolgreicher Bestätigung ausführen soll.
-- Tippe abschließend auf **←**, um zu speichern und zu den Gewohnheitseinstellungen zurückzukehren.
+    - Tippe auf der Detailseite der Gewohnheit auf **Habit Gate**, um es zu öffnen.
+    - Aktiviere **App-Blockierung** über den Schalter.
+    - Füge unter **Zu blockierende Apps & Websites** die zu blockierenden Apps und/oder Websites hinzu.
+    - Aktiviere unter **Verifizierungsmethode** eine oder mehrere Methoden über den jeweiligen Schalter.
+    - Wähle unter **Umgehungsregel**, wie streng Blockierung und Verifizierung sein sollen.
+    - Aktiviere unter **Nach der Verifizierung** die Automatisierung, die eine Gewohnheit nach erfolgreicher Verifizierung als erledigt markiert.
+    - Tippe abschließend auf ✓, um zu speichern und zu den Gewohnheitseinstellungen zurückzukehren.
 
-## Bestätigungsmethoden
+    ## Verifizierungsmethoden
 
-### Nach Standort bestätigen
+    ### Per Standort verifizieren
 
-**Einrichtung**
+    **Einrichtung**
 
-![Habit Gate Standort Android 1](/images/HabitGate_Location_Android-1.png "Habit Gate Standort Android 1")
+    ![Habit Gate Standort](/images/habitgate-location.png "Habit Gate Standort")
 
-1. Wähle in **Habit Gate** unter **Bestätigungsmethode** die Option **Nach Standort bestätigen**.
-2. Tippe auf **Standort auswählen**.
-3. Wähle **Aktueller Standort** oder suche einen Ort, der die Bestätigung erfüllen soll, etwa dein Fitnessstudio oder eine Bibliothek.
-4. Lege die Entfernung fest, innerhalb derer die Gewohnheit zählen soll.
-5. Tippe auf ←, um zu speichern und zurückzukehren.
+    1. Aktiviere in **Habit Gate** unter **Verifizierungsmethode** die Option **Standort**.
+    2. Tippe auf **Standort auswählen**.
+    3. Wähle **Aktueller Standort** oder **suche nach dem Ort**, der für die Verifizierung gelten soll, etwa dein Fitnessstudio oder eine Bibliothek.
+    4. Lege die Entfernung fest. So nah musst du dem Ort sein, damit die Gewohnheit zählt.
+    5. Tippe auf ✓, um zu speichern und zurückzukehren.
 
-**Bestätigung**
+    **Verifizierung**
 
-1. Gehe zum markierten Ort und halte dich innerhalb der festgelegten Entfernung auf.
-2. Öffne eine blockierte App oder Website und tippe auf dem Blockierungsbildschirm auf **Bestätigen**.
-3. Befindest du dich im erlaubten Bereich, kannst du auf **Bestätigen** tippen. Andernfalls ist die Schaltfläche deaktiviert und die Entfernung zum erforderlichen Bereich wird angezeigt.
+    1. Gehe zum markierten Ort und halte dich innerhalb der festgelegten Entfernung auf.
+    2. Öffne eine blockierte App oder Website, um den Blockierungsbildschirm aufzurufen. Tippe dann auf **Verifizieren**.
+    3. Auf dem nächsten Bildschirm wird dein Standort geprüft. Befindest du dich im Bereich, der für die Verifizierung gilt, kannst du auf diesem Bildschirm auf **Verifizieren** tippen.
+    4. Sobald die Verifizierung angezeigt wird, tippe unten auf ✓, um die App oder Website zu nutzen.
 
-<Frame>
-  <img
-    src="/images/Verify-by-Location.png"
-    alt="Nach Standort bestätigen"
-    title="Nach Standort bestätigen"
-  />
-</Frame>
+    ### Per Foto verifizieren
 
-### Mit Foto bestätigen
+    **Einrichtung**
 
-**Einrichtung**
+    ![Habit Gate Foto](/images/habitgate-photo.png "Habit Gate Foto")
 
-![Habit Gate Foto Android 1](/images/HabitGate_Photo_Android-1.png "Habit Gate Foto Android 1")
+    1. Aktiviere in **Habit Gate** unter **Verifizierungsmethode** die Option **Foto**.<br />Dein Foto wird von unserem KI-Agenten geprüft. Wenn du diese Methode zum ersten Mal aktivierst, bittet dich die App daher um die Berechtigung für den KI-Zugriff. Wähle **Erlauben & fortfahren**.
+    2. Beschreibe, was das Foto zeigen soll. Sei dabei konkret. „_Meine Laufschuhe vor der Haustür_“ funktioniert besser als „_Beweis, dass ich gelaufen bin_“.
+    3. Unter **Foto-Anforderungen** siehst du die geltenden Regeln:
+       1. Neues Foto aufnehmen
+       2. Muss sich von früheren Fotos unterscheiden
+    4. Tippe auf ✓, um zu speichern und zurückzukehren.
 
-1. Wähle unter **Bestätigungsmethode** die Option **Mit Foto bestätigen**.
-2. Beschreibe genau, was das Foto zeigen soll. „Meine Laufschuhe vor der Haustür“ ist besser als „Beweis, dass ich gelaufen bin“.
-3. Aktiviere optional folgende Regeln:
-   1. Neues Foto aufnehmen
-   2. Muss sich von vorherigen Fotos unterscheiden
-4. Tippe auf ←, um zu speichern und zurückzukehren.
+    **Verifizierung**
 
-**Bestätigung**
+    1. Öffne eine blockierte App oder Website, um den Blockierungsbildschirm aufzurufen. Tippe dann auf **Verifizieren**.
+    2. Nimm ein Foto auf, das deiner Beschreibung entspricht.
+    3. Warte, bis die KI von Habitify das Foto mit deiner Beschreibung abgleicht:
+       1. Erfüllt dein Foto die Anforderungen nicht, wird ein Grund angezeigt. Du kannst auf **Neues Foto aufnehmen** tippen und es erneut versuchen.
+       2. Erfüllt dein Foto die Anforderungen, siehst du ein grünes ✔️.
+    4. Tippe unten auf ✓, um die App oder Website zu nutzen.
 
-1. Öffne eine blockierte App oder Website und tippe auf **Bestätigen**.
-3. Nimm ein Foto auf, das deiner Beschreibung entspricht.
-4. Warte, während Habitify AI das Foto prüft:
-   1. Wird es abgelehnt, erscheint eine Begründung. Tippe auf **Weiteres Foto aufnehmen** und versuche es erneut.
-   2. Wird es akzeptiert, erscheint ein grünes ✔️. Tippe auf **Mit [blockierter App/Website] fortfahren**, um sie zu verwenden.
+    ### Per Bildschirmzeit verifizieren
 
-![Mit Foto bestätigen Android](/images/Verify-by-Photo_Android.png "Mit Foto bestätigen Android")
+    **Einrichtung**
 
-### Mit Bildschirmzeit bestätigen
+    ![Habit Gate Bildschirmzeit](/images/habitgate-screentime.png "Habit Gate Bildschirmzeit")
 
-**Einrichtung**
+    1. Aktiviere in **Habit Gate** unter **Verifizierungsmethode** die Option **Bildschirmzeit**.
+    2. Wähle die App, deren Bildschirmzeit erfasst werden soll.
+    3. Lege die Zielzeit fest.
+    4. Tippe auf ✓, um zu speichern und zurückzukehren.
 
-![Habit Gate Bildschirmzeit Android 1](/images/HabitGate_ScreenTime_Android-1.png "Habit Gate Bildschirmzeit Android 1")
+    **Verifizierung**
 
-1. Wähle unter **Bestätigungsmethode** die Option **Mit Bildschirmzeit bestätigen**.
-2. Wähle die zu verwendende App, zum Beispiel Duolingo.
-3. Lege die Zielzeit fest, beispielsweise 30 Minuten.
-4. Tippe auf ←, um zu speichern und zurückzukehren.
+    1. Öffne die ausgewählte App und nutze sie, bis du die Zielzeit erreichst.
+    2. Öffne eine blockierte App oder Website, um den Blockierungsbildschirm aufzurufen. Tippe dann auf **Verifizieren**.
+    3. Auf dem nächsten Bildschirm siehst du, ob du die Zielzeit erreicht hast oder wie viel dir noch fehlt.
+    4. Ist deine Bildschirmzeit ausreichend, kannst du auf **Verifizieren** tippen. Andernfalls ist die Schaltfläche deaktiviert.
+    5. Sobald die Verifizierung angezeigt wird, tippe unten auf ✓, um die App oder Website zu nutzen.
 
-**Bestätigung**
+    ### Per Apple Health verifizieren
 
-1. Verwende die ausgewählte App, bis du die Zielzeit erreicht hast.
-2. Öffne eine blockierte App oder Website und tippe auf **Bestätigen**.
-3. Ist die Bildschirmzeit ausreichend, kannst du erneut auf **Bestätigen** tippen. Andernfalls bleibt die Schaltfläche deaktiviert.
+    **Einrichtung**
 
-![Mit Bildschirmzeit bestätigen 1](/images/Verify-by-Screen-Time-1.png "Mit Bildschirmzeit bestätigen 1")
+    ![Habit Gate Gesundheit](/images/habitgate-health.png "Habit Gate Gesundheit")
 
-### Mit Health Connect bestätigen
+    1. Aktiviere in **Habit Gate** unter **Verifizierungsmethode** die Option **Gesundheit**.
+    2. Wähle unter **Zielaktivität** die Aktivität, die du erfassen möchtest.
+    3. Lege unter **Ziele** den Wert fest, den du erreichen musst.
+    4. Tippe auf ✓, um zu speichern und zurückzukehren.
 
-**Einrichtung**
+    **Verifizierung**
 
-![Habit Gate Health Connect Android](/images/HabitGate_HealthConnect_Android.png "Habit Gate Health Connect Android")
+    1. Führe die Aktivität aus, bis du dein Ziel erreichst. Die Daten stammen aus deiner Gesundheits-App.
+    2. Öffne eine blockierte App oder Website, um den Blockierungsbildschirm aufzurufen. Tippe dann auf **Verifizieren**.
+    3. Auf dem nächsten Bildschirm siehst du, ob du das Ziel erreicht hast oder wie viel dir noch fehlt.
+    4. Hast du das Ziel erreicht, kannst du auf **Verifizieren** tippen. Andernfalls ist die Schaltfläche deaktiviert.
+    5. Sobald die Verifizierung angezeigt wird, tippe unten auf ✓, um die App oder Website zu nutzen.
 
-1. Wähle unter **Bestätigungsmethode** die Option **Mit Health Connect bestätigen**.
-2. Wähle unter **Zielaktivität** eine Aktivität wie Schritte oder verbrannte Kalorien.
-3. Lege unter **Ziele** den erforderlichen Wert fest, etwa 10.000 Schritte oder 800 kcal.
-4. Tippe auf ←, um zu speichern und zurückzukehren.
+    ### Per NFC verifizieren
 
-**Bestätigung**
+    **Einrichtung**
 
-1. Führe die Aktivität aus, bis du das Ziel erreichst. Die Daten stammen aus deiner Gesundheits-App.
-2. Öffne eine blockierte App oder Website und tippe auf **Bestätigen**.
-4. Du kannst deinen aktuellen Wert prüfen. Beim ersten Mal musst du möglicherweise Zugriff auf Health Connect erlauben.
-5. Nach Erreichen des Zielwerts kannst du auf **Bestätigen** tippen; andernfalls bleibt die Schaltfläche deaktiviert.
+    ![Habit Gate NFC](/images/habitgate-nfc.png "Habit Gate NFC")
 
-![Mit Gesundheitsdaten bestätigen](/images/Verify-by-Health-data.png "Mit Gesundheitsdaten bestätigen")
+    1. Aktiviere in **Habit Gate** unter **Verifizierungsmethode** die Option **NFC**.
+    2. Tippe auf **Tag zum Verknüpfen scannen...**
+    3. Scanne den NFC-Tag, den du mit dieser Gewohnheit verknüpfen möchtest, und hinterlasse eine kurze Nachricht. Sie erscheint auf dem Blockierungsbildschirm und erinnert dich daran, was du tun musst, um die Blockierung aufzuheben.
+    4. Tippe auf ✓, um zu speichern und zurückzukehren.
 
-### Mit NFC bestätigen
+    **Verifizierung**
 
-**Einrichtung**
+    1. Öffne eine blockierte App oder Website, um den Blockierungsbildschirm aufzurufen.
+    2. Tippe auf **Verifizieren**.
+    3. Halte dein Smartphone an den verknüpften Tag.
+    4. Sobald die Verifizierung angezeigt wird, tippe unten auf ✓, um die App oder Website zu nutzen.
 
-![NFC-Bestätigung einrichten](/images/NFC-Verify-SetUp.png "NFC-Bestätigung einrichten")
+    ## Umgehungsregel
 
-1. Wähle unter **Bestätigungsmethode** die Option **Mit NFC bestätigen**.
-2. Tippe auf **Tag zum Verknüpfen scannen...**.
-3. Scanne den NFC-Tag und hinterlasse eine kurze Nachricht für den Blockierungsbildschirm, die dich an die erforderliche Handlung erinnert.
-4. Tippe auf ←, um zu speichern und zurückzukehren.
+    ![Habit Gate Umgehungsregel](/images/habitgate-bypasspolicy.png "Habit Gate Umgehungsregel")
 
-**Bestätigung**
+    Für die Umgehungsregel gibt es 3 Stufen:
 
-1. Öffne eine blockierte App oder Website.
-2. Tippe auf **Bestätigen** und wähle **NFC**.
-3. Halte dein Smartphone an den verknüpften Tag.
+    - **Einfach:** Auf dem Blockierungsbildschirm erhältst du neben der Schaltfläche **Gewohnheit verifizieren** auch die Schaltfläche **Zugriff benötigt?**, die dir 15 Minuten Zugriff gewährt, bevor eine Verifizierung erforderlich ist.
+    - **Verzögert:** Auf dem Blockierungsbildschirm erhältst du neben der Schaltfläche **Gewohnheit verifizieren** auch die Schaltfläche **Zugriff benötigt?**, mit der du die Blockierung umgehen kannst, indem du die Gewohnheit in der App als erledigt, übersprungen oder nicht geschafft markierst.
+    - **Streng:** Auf dem Blockierungsbildschirm erhältst du nur die Schaltfläche **Gewohnheit verifizieren**. Die Verifizierung kann nicht übersprungen werden.
 
-![Mit NFC bestätigen](/images/Verify-by-NFC.png "Mit NFC bestätigen")
+    ## Nach der Verifizierung
 
-## Umgehungsrichtlinie
+    Diese Einstellung bestimmt, was Habitify zusätzlich ausführt, sobald deine Verifizierung akzeptiert wird. Dies geschieht automatisch, sodass du nach dem Öffnen des Gates nichts weiter tun musst.
 
-Es gibt drei Strengegrade:
+    ![Habit Gate Nach der Verifizierung](/images/habitgate-afterverification.png "Habit Gate Nach der Verifizierung")
 
-- **Einfach:** Du kannst blockierte Apps nach einer kurzen Bestätigung jederzeit öffnen. Eine Verifizierung ist nicht erforderlich.
-- **Reibung:** Nach einer Bestätigung durch Habitify kannst du blockierte Apps kurz verwenden; anschließend werden sie erneut blockiert.
-- **Streng:** Blockierte Apps bleiben bis zur Verifizierung der Gewohnheit gesperrt. Die Bestätigung kann nicht übersprungen werden.
+    Es gibt 2 Optionen:
 
-![Umgehungsrichtlinie 1](/images/Bypass-Policy-1.png "Umgehungsrichtlinie 1")
+    - **Gewohnheit als erledigt markieren:** Wird deine Verifizierung akzeptiert, hakt Habitify die Gewohnheit für dich ab.
+    - **Fotos in Gewohnheitsnotizen speichern:** Wird ein Foto für die Verifizierung akzeptiert, speichert Habitify es in der Notiz dieser Gewohnheit. Diese Option ist verfügbar, wenn du die Verifizierung per Foto aktivierst.
+  </Tab>
+  <Tab title="Android">
+    ## Schnelleinrichtung
 
-## Nach der Bestätigung
+    So richtest du Habit Gate für eine Gewohnheit ein:
 
-Diese Einstellung bestimmt, was Habitify im Moment einer akzeptierten Bestätigung zusätzlich ausführt. Dies geschieht automatisch, sobald das Gate geöffnet wird.
+    - Tippe auf der Detailseite der Gewohnheit auf **Habit Gate**.
+    - Aktiviere es mit der Option **Apps & Websites blockieren**.
+    - Füge unter **Apps & Websites** die zu blockierenden Apps und/oder Websites hinzu.
+    - Wähle eine Verifizierungsmethode, mit der der Abschluss der Gewohnheit verifiziert und die Apps beziehungsweise Websites entsperrt werden.
+    - Wähle unter **Umgehungsregel**, wie streng Blockierung und Verifizierung sein sollen.
+    - Lege unter **Nach der Verifizierung** fest, was die App nach erfolgreicher Verifizierung ausführen soll.
+    - Tippe abschließend auf **←**, um zu speichern und zu den Gewohnheitseinstellungen zurückzukehren.
 
-Es gibt zwei Optionen:
+    ## Verifizierungsmethoden
 
-- **Gewohnheit als abgeschlossen markieren:** Habitify hakt die Gewohnheit nach erfolgreicher Bestätigung für dich ab.
-- **Foto in Gewohnheitsnotizen speichern:** Ein zur Bestätigung akzeptiertes Foto wird in der Notiz der Gewohnheit gespeichert.
+    ### Per Standort verifizieren
+
+    **Einrichtung**
+
+    ![Habit Gate Standort Android 1](/images/HabitGate_Location_Android-1.png "Habit Gate Standort Android 1")
+
+    1. Wähle in **Habit Gate** unter **Verifizierungsmethode** die Option **Per Standort verifizieren**.
+    2. Tippe auf **Standort auswählen**.
+    3. Wähle **Aktueller Standort** oder **suche nach dem Ort**, der für die Verifizierung gelten soll, etwa dein Fitnessstudio oder eine Bibliothek.
+    4. Lege die Entfernung fest. So nah musst du dem Ort sein, damit die Gewohnheit zählt.
+    5. Tippe auf ←, um zu speichern und zurückzukehren.
+
+    **Verifizierung**
+
+    1. Gehe zum markierten Ort und halte dich innerhalb der festgelegten Entfernung auf.
+    2. Öffne eine blockierte App oder Website, um den Blockierungsbildschirm aufzurufen. Tippe dann auf **Verifizieren**.
+    3. Befindest du dich im Bereich, der für die Verifizierung gilt, kannst du auf diesem Bildschirm auf **Verifizieren** tippen. <br />Andernfalls ist die Schaltfläche deaktiviert und die Entfernung von deinem Standort zum erforderlichen Bereich wird angezeigt.
+
+    <Frame>
+      <img
+        src="/images/Verify-by-Location.png"
+        alt="Per Standort verifizieren"
+        title="Per Standort verifizieren"
+      />
+    </Frame>
+
+    ### Per Foto verifizieren
+
+    **Einrichtung**
+
+    ![Habit Gate Foto Android 1](/images/HabitGate_Photo_Android-1.png "Habit Gate Foto Android 1")
+
+    1. Wähle in **Habit Gate** unter **Verifizierungsmethode** die Option **Per Foto verifizieren**.
+    2. Beschreibe, was das Foto zeigen soll. Sei dabei konkret. „_Meine Laufschuhe vor der Haustür_“ funktioniert besser als „_Beweis, dass ich gelaufen bin_“.
+    3. Unter **Foto-Anforderungen** siehst du die geltenden Regeln:
+       1. Neues Foto aufnehmen
+       2. Muss sich von früheren Fotos unterscheiden
+    4. Tippe auf ←, um zu speichern und zurückzukehren.
+
+    **Verifizierung**
+
+    1. Öffne eine blockierte App oder Website, um den Blockierungsbildschirm aufzurufen. Tippe dann auf **Verifizieren**.
+    2. Nimm ein Foto auf, das deiner Beschreibung entspricht.
+    3. Warte, bis die KI von Habitify das Foto mit deiner Beschreibung abgleicht:
+       1. Erfüllt dein Foto die Anforderungen nicht, wird ein Grund angezeigt. Du kannst auf **Neues Foto aufnehmen** tippen und es erneut versuchen.
+       2. Erfüllt dein Foto die Anforderungen, siehst du ein grünes ✔️ und kannst auf **Weiter mit [blockierte App/Website]** tippen, um die App bzw. Website zu nutzen.
+
+    ![Per Foto verifizieren Android](/images/Verify-by-Photo_Android.png "Per Foto verifizieren Android")
+
+    ### Per Bildschirmzeit verifizieren
+
+    **Einrichtung**
+
+    ![Habit Gate Bildschirmzeit Android 1](/images/HabitGate_ScreenTime_Android-1.png "Habit Gate Bildschirmzeit Android 1")
+
+    1. Wähle in **Habit Gate** unter **Verifizierungsmethode** die Option **Per Bildschirmzeit verifizieren**.
+    2. Wähle die App, die du nutzen wirst, zum Beispiel Duolingo.
+    3. Lege die Zielzeit fest, zum Beispiel 30 Minuten.
+    4. Tippe auf ←, um zu speichern und zurückzukehren.
+
+    **Verifizierung**
+
+    1. Öffne die ausgewählte App und nutze sie, bis du die Zielzeit erreichst.
+    2. Öffne eine blockierte App oder Website, um den Blockierungsbildschirm aufzurufen. Tippe dann auf **Verifizieren**.
+    3. Ist deine Bildschirmzeit ausreichend, kannst du auf **Verifizieren** tippen. Andernfalls ist die Schaltfläche deaktiviert.
+
+    ![Per Bildschirmzeit verifizieren 1](/images/Verify-by-Screen-Time-1.png "Per Bildschirmzeit verifizieren 1")
+
+    ### Per Health Connect verifizieren
+
+    **Einrichtung**
+
+    ![Habit Gate Health Connect Android](/images/HabitGate_HealthConnect_Android.png "Habit Gate Health Connect Android")
+
+    1. Wähle in **Habit Gate** unter **Verifizierungsmethode** die Option **Per Health Connect verifizieren**.
+    2. Wähle unter **Zielaktivität** die Aktivität, die du erfassen möchtest, zum Beispiel Schritte oder verbrannte Kalorien.
+    3. Lege unter **Ziele** den Wert fest, den du erreichen musst, zum Beispiel 10.000 Schritte oder 800 kcal.
+    4. Tippe auf ←, um zu speichern und zurückzukehren.
+
+    **Verifizierung**
+
+    1. Führe die Aktivität aus, bis du dein Ziel erreichst. Die Daten stammen aus deiner Gesundheits-App.
+    2. Öffne eine blockierte App oder Website, um den Blockierungsbildschirm aufzurufen. Tippe dann auf **Verifizieren**.
+    3. Du kannst schnell prüfen, wie viel du schon geschafft hast. Beim ersten Mal wirst du möglicherweise gebeten, den Zugriff auf Health Connect zu erlauben.
+    4. Hast du den Zielwert erreicht, kannst du auf **Verifizieren** tippen. Andernfalls ist die Schaltfläche deaktiviert.
+
+    ![Per Gesundheitsdaten verifizieren](/images/Verify-by-Health-data.png "Per Gesundheitsdaten verifizieren")
+
+    ### Per NFC verifizieren
+
+    **Einrichtung**
+
+    ![NFC-Verifizierung einrichten](/images/NFC-Verify-SetUp.png "NFC-Verifizierung einrichten")
+
+    1. Wähle in **Habit Gate** unter **Verifizierungsmethode** die Option **Per NFC verifizieren**.
+    2. Tippe auf **Tag zum Verknüpfen scannen...**
+    3. Scanne den NFC-Tag, den du mit dieser Gewohnheit verknüpfen möchtest, und hinterlasse eine kurze Nachricht. Sie erscheint auf dem Blockierungsbildschirm und erinnert dich daran, was du tun musst, um die Blockierung aufzuheben.
+    4. Tippe auf ←, um zu speichern und zurückzukehren.
+
+    **Verifizierung**
+
+    1. Öffne eine blockierte App oder Website, um den Blockierungsbildschirm aufzurufen.
+    2. Tippe auf **Verifizieren** und wähle **NFC**.
+    3. Halte dein Smartphone an den verknüpften Tag.
+
+    ![Per NFC verifizieren](/images/Verify-by-NFC.png "Per NFC verifizieren")
+
+    ## Umgehungsregel
+
+    Für die Umgehungsregel gibt es 3 Stufen:
+
+    - **Einfach:** Du kannst blockierte Apps nach einer kurzen Bestätigung jederzeit öffnen. Eine Verifizierung ist nicht erforderlich.
+    - **Verzögert:** Du kannst blockierte Apps kurzzeitig öffnen, nachdem Habitify dich um eine Bestätigung gebeten hat. Danach werden sie wieder blockiert.
+    - **Streng:** Blockierte Apps bleiben gesperrt, bis die Gewohnheit verifiziert ist. Die Verifizierung kann nicht übersprungen werden.
+
+    ![Umgehungsregel 1](/images/Bypass-Policy-1.png "Umgehungsregel 1")
+
+    ## Nach der Verifizierung
+
+    Diese Einstellung bestimmt, was Habitify zusätzlich ausführt, sobald deine Verifizierung akzeptiert wird. Dies geschieht automatisch, sodass du nach dem Öffnen des Gates nichts weiter tun musst.
+
+    Es gibt 2 Optionen:
+
+    - **Gewohnheit als erledigt markieren:** Wird deine Verifizierung akzeptiert, hakt Habitify die Gewohnheit für dich ab.
+    - **Fotos in Gewohnheitsnotizen speichern:** Wird ein Foto für die Verifizierung akzeptiert, speichert Habitify es in der Notiz dieser Gewohnheit. Diese Option ist verfügbar, wenn du die Verifizierung per Foto aktivierst.
+  </Tab>
+</Tabs>
 
 ## Häufig gestellte Fragen
 
 <Accordion title="**Werden meine Apps am nächsten Tag erneut blockiert?**">
-  Ja. Das Gate wird um Mitternacht (0:00 Uhr) zurückgesetzt. Nach der Bestätigung bleiben Apps und Websites für den Rest des Tages entsperrt. Um 0:00 Uhr werden sie erneut blockiert, bis du die Gewohnheit wieder bestätigst.
+  Ja. Das Gate wird um Mitternacht (0:00 Uhr) zurückgesetzt. Nach der Verifizierung bleiben Apps und Websites für den Rest des Tages entsperrt. Um 0:00 Uhr werden sie erneut blockiert, bis du die Gewohnheit wieder verifizierst.
 </Accordion>
 
 <Accordion title="**Was passiert, wenn dieselbe App von mehreren Gewohnheiten blockiert wird?**">
-  Du musst alle betreffenden Gewohnheiten bestätigen. Die Bestätigung einer Gewohnheit entsperrt die App nicht, solange eine weitere blockierende Gewohnheit noch nicht bestätigt wurde.
+  Du musst alle betreffenden Gewohnheiten verifizieren. Die Verifizierung einer Gewohnheit entsperrt die App nicht, solange eine weitere blockierende Gewohnheit noch nicht verifiziert wurde.
 </Accordion>
 
-<Accordion title="**Welche Bestätigungsmethode wird zuerst angezeigt, wenn mehrere aktiviert sind?**">
-  Habitify verwendet eine feste Reihenfolge: Standort, Foto, Bildschirmzeit, Health Connect und anschließend NFC. Du kannst sie nicht neu anordnen, aber auf dem Blockierungsbildschirm über **Andere Bestätigungsmöglichkeiten** zwischen ihnen wechseln.
+<Accordion title="**Welche Verifizierungsmethode wird zuerst angezeigt, wenn mehrere aktiviert sind?**">
+  Habitify verwendet eine feste Reihenfolge: Standort, Foto, Bildschirmzeit, Health Connect und anschließend NFC. Du kannst sie nicht neu anordnen, aber auf dem Blockierungsbildschirm über „Andere Verifizierungsmethoden“ zwischen ihnen wechseln.
 </Accordion>

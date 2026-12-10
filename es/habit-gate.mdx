@@ -6,145 +6,282 @@ Habit Gate bloquea las aplicaciones y los sitios web que elijas hasta que comple
 
 <iframe src="https://www.youtube.com/embed/6WWm0HKVGqs" title="YouTube video player" frameborder="0" className="w-full aspect-video rounded-xl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen />
 
-## Configuración rápida
+<Tabs>
+  <Tab title="iOS">
+    ## Configuración rápida
 
-Para configurar Habit Gate en un hábito:
+    Para configurar Habit Gate en un hábito:
 
-- En la pantalla de ajustes detallados del hábito, toca **Habit Gate**.
-- Actívalo eligiendo la opción **Bloquear aplicaciones y sitios web**.
-- En **Aplicaciones y sitios web**, añade las aplicaciones o los sitios web que deben bloquearse.
-- Elige el método de verificación que se utilizará para confirmar que has completado el hábito y desbloquear las aplicaciones o los sitios web.
-- En **Política para omitir el bloqueo**, elige el nivel de rigor del bloqueo y de la verificación.
-- En **Después de la verificación**, elige lo que debe ejecutar la aplicación cuando la verificación se complete correctamente.
-- Cuando termines, toca **←** para guardar la configuración y volver a la pantalla de ajustes del hábito.
+    - En la pantalla de ajustes detallados del hábito, toca para abrir **Habit Gate**.
+    - Activa el interruptor de **Bloqueo de apps**.
+    - En **Apps y sitios web que bloquear**, añade las aplicaciones o los sitios web que deben bloquearse.
+    - En **Método de verificación**, activa uno o varios métodos con su interruptor.
+    - En **Política de omisión**, elige el nivel de rigor del bloqueo y de la verificación.
+    - En **Tras la verificación**, activa la automatización para marcar el hábito como completado cuando se verifique.
+    - Cuando termines, toca ✓ para guardar la configuración y volver a la pantalla de ajustes del hábito.
 
-## Métodos de verificación
+    ## Métodos de verificación
 
-### Verificar por ubicación
+    ### Verificar por ubicación
 
-**Cómo configurarlo**
+    **Cómo configurarlo**
 
-![Ubicación de Habit Gate en Android 1](/images/HabitGate_Location_Android-1.png "Ubicación de Habit Gate en Android 1")
+    ![Ubicación de Habit Gate](/images/habitgate-location.png "Ubicación de Habit Gate")
 
-1. En **Habit Gate**, dentro de **Método de verificación**, selecciona **Verificar por ubicación**.
-2. Toca **Elegir una ubicación**.
-3. Selecciona **Ubicación actual** o **busca el lugar** que debe ser válido para la verificación, como tu gimnasio o una biblioteca.
-4. Establece la distancia. Indica lo cerca que debes estar para que el hábito cuente.
-5. Toca ← para guardar y volver.
+    1. En **Habit Gate**, dentro de **Método de verificación**, activa **Ubicación**.
+    2. Toca **Elige una ubicación**.
+    3. Selecciona **Ubicación actual** o **busca el lugar** que debe ser válido para la verificación, como tu gimnasio o una biblioteca.
+    4. Establece la distancia. Indica lo cerca que debes estar para que el hábito cuente.
+    5. Toca ✓ para guardar y volver.
 
-**Cómo verificarlo**
+    **Cómo verificarlo**
 
-1. Ve al lugar marcado; debes encontrarte dentro de la distancia que hayas establecido.
-2. Abre una aplicación o un sitio web bloqueado para acceder a la pantalla de bloqueo. Después, toca **Verificar**.
-3. Si te encuentras dentro del área válida para la verificación, podrás tocar el botón **Verificar** de esta pantalla.<br />De lo contrario, el botón se desactivará y se mostrará la distancia entre tu ubicación y el área requerida.
+    1. Ve al lugar marcado; debes encontrarte dentro de la distancia que hayas establecido.
+    2. Abre una aplicación o un sitio web bloqueado para acceder a la pantalla de bloqueo. Después, toca **Verificar**.
+    3. En la siguiente pantalla se comprobará tu ubicación. Si te encuentras dentro del área válida para la verificación, podrás tocar el botón **Verificar** de esta pantalla.
+    4. Cuando aparezca como verificado, toca el botón ✓ de la parte inferior para acceder a la aplicación o al sitio web.
 
-<Frame>
-  <img
-    src="/images/Verify-by-Location.png"
-    alt="Verificar por ubicación"
-    title="Verificar por ubicación"
-  />
-</Frame>
+    ### Verificar mediante una foto
 
-### Verificar mediante una foto
+    **Cómo configurarlo**
 
-**Cómo configurarlo**
+    ![Foto de Habit Gate](/images/habitgate-photo.png "Foto de Habit Gate")
 
-![Foto de Habit Gate en Android 1](/images/HabitGate_Photo_Android-1.png "Foto de Habit Gate en Android 1")
+    1. En **Habit Gate**, dentro de **Método de verificación**, activa **Foto**.<br />Nuestro agente de IA revisará tu foto, por lo que la primera vez que actives este método, la aplicación te pedirá permiso de acceso a la IA. Elige **Permitir y continuar**.
+    2. Describe lo que debe mostrar la foto. Sé específico. «_Mis zapatillas de correr junto a la puerta_» funciona mejor que «_prueba de que he corrido_».
+    3. En **Requisitos de las fotos**, consulta las reglas obligatorias:
+       1. Hacer una foto nueva
+       2. Debe ser distinta de las fotos anteriores
+    4. Toca ✓ para guardar y volver.
 
-1. En **Habit Gate**, dentro de **Método de verificación**, selecciona **Verificar mediante una foto**.
-2. Describe lo que debe mostrar la foto. Sé específico. «_Mis zapatillas de correr junto a la puerta_» funciona mejor que «_prueba de que he corrido_».
-3. De forma opcional, activa estas reglas:
-   1. Hacer una foto nueva.
-   2. Debe ser diferente de las fotos anteriores.
-4. Toca ← para guardar y volver.
+    **Cómo verificarlo**
 
-**Cómo verificarlo**
+    1. Abre una aplicación o un sitio web bloqueado para acceder a la pantalla de bloqueo. Después, toca **Verificar**.
+    2. Haz una foto que coincida con tu descripción.
+    3. Espera a que la IA de Habitify compare la foto con la descripción:
+       1. Si la foto no cumple los requisitos, se mostrará el motivo. Puedes tocar **Hacer otra foto** y volver a intentarlo.
+       2. Si la foto cumple los requisitos, verás un ✔️ verde.
+    4. Toca el botón ✓ de la parte inferior para acceder a la aplicación o al sitio web.
 
-1. Abre una aplicación o un sitio web bloqueado para acceder a la pantalla de bloqueo. Después, toca **Verificar**.
-3. Haz una foto que coincida con tu descripción.
-4. Espera a que la IA de Habitify compare la foto con la descripción:
-   1. Si la foto no cumple los requisitos, se mostrará el motivo. Puedes tocar **Hacer otra foto** y volver a intentarlo.
-   2. Si la foto cumple los requisitos, verás un ✔️ verde y podrás tocar **Continuar con [la aplicación o el sitio web bloqueado]** para utilizarlo.
+    ### Verificar mediante el tiempo de pantalla
 
-![Verificar mediante una foto en Android](/images/Verify-by-Photo_Android.png "Verificar mediante una foto en Android")
+    **Cómo configurarlo**
 
-### Verificar mediante el tiempo de pantalla
+    ![Tiempo de pantalla de Habit Gate](/images/habitgate-screentime.png "Tiempo de pantalla de Habit Gate")
 
-**Cómo configurarlo**
+    1. En **Habit Gate**, dentro de **Método de verificación**, activa **Tiempo de pantalla**.
+    2. Elige la aplicación cuyo tiempo de pantalla quieres registrar.
+    3. Establece el tiempo objetivo.
+    4. Toca ✓ para guardar y volver.
 
-![Tiempo de pantalla de Habit Gate en Android 1](/images/HabitGate_ScreenTime_Android-1.png "Tiempo de pantalla de Habit Gate en Android 1")
+    **Cómo verificarlo**
 
-1. En **Habit Gate**, dentro de **Método de verificación**, selecciona **Verificar mediante el tiempo de pantalla**.
-2. Elige la aplicación que vas a utilizar, como Duolingo.
-3. Establece el tiempo objetivo, por ejemplo, 30 minutos.
-4. Toca ← para guardar y volver.
+    1. Abre la aplicación elegida y utilízala hasta alcanzar el tiempo objetivo.
+    2. Abre una aplicación o un sitio web bloqueado para acceder a la pantalla de bloqueo. Después, toca **Verificar**.
+    3. En la siguiente pantalla podrás ver si has alcanzado el tiempo objetivo o cuánto te falta para alcanzarlo.
+    4. Si el tiempo de pantalla cumple el requisito, podrás tocar el botón **Verificar**. De lo contrario, el botón estará desactivado.
+    5. Cuando aparezca como verificado, toca el botón ✓ de la parte inferior para acceder a la aplicación o al sitio web.
 
-**Cómo verificarlo**
+    ### Verificar mediante Apple Health
 
-1. Abre la aplicación elegida y utilízala hasta alcanzar el tiempo objetivo.
-2. Abre una aplicación o un sitio web bloqueado para acceder a la pantalla de bloqueo. Después, toca **Verificar**.
-3. Si el tiempo de pantalla cumple el requisito, podrás tocar el botón **Verificar**. De lo contrario, el botón estará desactivado.
+    **Cómo configurarlo**
 
-![Verificar mediante el tiempo de pantalla 1](/images/Verify-by-Screen-Time-1.png "Verificar mediante el tiempo de pantalla 1")
+    ![Salud de Habit Gate](/images/habitgate-health.png "Salud de Habit Gate")
 
-### Verificar mediante Health Connect
+    1. En **Habit Gate**, dentro de **Método de verificación**, activa **Salud**.
+    2. En **Actividad objetivo**, elige la actividad que quieres registrar.
+    3. En **Objetivos**, establece el valor que debes alcanzar.
+    4. Toca ✓ para guardar y volver.
 
-**Cómo configurarlo**
+    **Cómo verificarlo**
 
-![Health Connect de Habit Gate en Android](/images/HabitGate_HealthConnect_Android.png "Health Connect de Habit Gate en Android")
+    1. Realiza la actividad hasta alcanzar el objetivo. Los datos proceden de tu aplicación de salud.
+    2. Abre una aplicación o un sitio web bloqueado para acceder a la pantalla de bloqueo. Después, toca **Verificar**.
+    3. En la siguiente pantalla podrás ver si has alcanzado el objetivo o cuánto te falta para alcanzarlo.
+    4. Si alcanzas el objetivo, podrás tocar el botón **Verificar**. De lo contrario, el botón estará desactivado.
+    5. Cuando aparezca como verificado, toca el botón ✓ de la parte inferior para acceder a la aplicación o al sitio web.
 
-1. En **Habit Gate**, dentro de **Método de verificación**, selecciona **Verificar mediante Health Connect**.
-2. En **Actividad objetivo**, elige la actividad que quieres registrar, como Pasos o Calorías quemadas.
-3. En **Objetivos**, establece el valor que debes alcanzar, como 10 000 pasos u 800 kcal.
-4. Toca ← para guardar y volver.
+    ### Verificar mediante NFC
 
-**Cómo verificarlo**
+    **Cómo configurarlo**
 
-1. Realiza la actividad hasta alcanzar el objetivo. Los datos proceden de tu aplicación de salud.
-2. Abre una aplicación o un sitio web bloqueado para acceder a la pantalla de bloqueo. Después, toca **Verificar**.
-4. Puedes consultar rápidamente cuánto has realizado. La primera vez, es posible que se te pida permiso para acceder a Health Connect.
-5. Si alcanzas el valor del objetivo, podrás tocar el botón **Verificar**. De lo contrario, el botón estará desactivado.
+    ![NFC de Habit Gate](/images/habitgate-nfc.png "NFC de Habit Gate")
 
-![Verificar mediante datos de salud](/images/Verify-by-Health-data.png "Verificar mediante datos de salud")
+    1. En **Habit Gate**, dentro de **Método de verificación**, activa **NFC**.
+    2. Toca **Escanea una etiqueta para vincular...**
+    3. Escanea la etiqueta NFC que quieres vincular con el hábito y escribe un mensaje breve. El mensaje aparecerá en la pantalla de bloqueo y puede ayudarte a recordar lo que debes hacer para eliminar el bloqueo.
+    4. Toca ✓ para guardar y volver.
 
-### Verificar mediante NFC
+    **Cómo verificarlo**
 
-**Cómo configurarlo**
+    1. Abre una aplicación o un sitio web bloqueado para acceder a la pantalla de bloqueo.
+    2. Toca **Verificar**.
+    3. Acerca el teléfono a la etiqueta vinculada.
+    4. Cuando aparezca como verificado, toca el botón ✓ de la parte inferior para acceder a la aplicación o al sitio web.
 
-![Configuración de la verificación NFC](/images/NFC-Verify-SetUp.png "Configuración de la verificación NFC")
+    ## Política de omisión
 
-1. En **Habit Gate**, dentro de **Método de verificación**, selecciona **Verificar mediante NFC**.
-2. Toca **Escanear una etiqueta para vincularla...**
-3. Escanea la etiqueta NFC que quieres vincular con el hábito y escribe un mensaje breve. El mensaje aparecerá en la pantalla de bloqueo y puede ayudarte a recordar lo que debes hacer para eliminar el bloqueo.
-4. Toca ← para guardar y volver.
+    ![Política de omisión de Habit Gate](/images/habitgate-bypasspolicy.png "Política de omisión de Habit Gate")
 
-**Cómo verificarlo**
+    La política de omisión ofrece 3 niveles:
 
-1. Abre una aplicación o un sitio web bloqueado para acceder a la pantalla de bloqueo.
-2. Toca **Verificar** y elige **NFC**.
-3. Acerca el teléfono a la etiqueta vinculada.
+    - **Fácil:** en la pantalla de bloqueo, además del botón **Verificar hábito**, también tienes el botón **¿Necesitas acceso?**, que te da 15 minutos de acceso antes de pedirte la verificación.
+    - **Con fricción:** en la pantalla de bloqueo, además del botón **Verificar hábito**, también tienes el botón **¿Necesitas acceso?**, que te permite omitir el bloqueo marcando el hábito como completado, omitido o fallido en la aplicación.
+    - **Estricto:** en la pantalla de bloqueo solo tienes el botón **Verificar hábito**. No es posible omitir la verificación.
 
-![Verificar mediante NFC](/images/Verify-by-NFC.png "Verificar mediante NFC")
+    ## Tras la verificación
 
-## Política para omitir el bloqueo
+    Este ajuste controla qué otras acciones realiza Habitify cuando se acepta la verificación. Se ejecuta automáticamente, por lo que no necesitas hacer nada más cuando se abre el bloqueo.
 
-La política para omitir el bloqueo ofrece 3 niveles:
+    ![Tras la verificación de Habit Gate](/images/habitgate-afterverification.png "Tras la verificación de Habit Gate")
 
-- **Fácil:** puedes abrir las aplicaciones bloqueadas en cualquier momento después de una confirmación rápida. No se necesita ninguna verificación.
-- **Con fricción:** puedes abrir las aplicaciones bloqueadas durante un breve periodo después de que Habitify te pida confirmación. Después, se vuelven a bloquear.
-- **Estricto:** las aplicaciones bloqueadas permanecen bloqueadas hasta que se verifica el hábito. No es posible omitir la verificación.
+    Hay 2 opciones:
 
-![Política para omitir el bloqueo 1](/images/Bypass-Policy-1.png "Política para omitir el bloqueo 1")
+    - **Marcar hábito como completado:** cuando se acepta la verificación, Habitify marca el hábito por ti.
+    - **Guardar fotos en las notas del hábito:** cuando se acepta una foto para la verificación, Habitify la guarda en la nota de ese hábito. Esta opción está disponible cuando activas la verificación mediante foto.
+  </Tab>
+  <Tab title="Android">
+    ## Configuración rápida
 
-## Después de la verificación
+    Para configurar Habit Gate en un hábito:
 
-Este ajuste controla qué otras acciones realiza Habitify cuando se acepta la verificación. Se ejecuta automáticamente, por lo que no necesitas hacer nada más cuando se abre el bloqueo.
+    - En la pantalla de ajustes detallados del hábito, toca **Habit Gate**.
+    - Actívalo eligiendo la opción **Bloquear apps y sitios web**.
+    - En **Apps y sitios web**, añade las aplicaciones o los sitios web que deben bloquearse.
+    - Elige el método de verificación que se utilizará para confirmar que has completado el hábito y desbloquear las aplicaciones o los sitios web.
+    - En **Política de omisión**, elige el nivel de rigor del bloqueo y de la verificación.
+    - En **Tras la verificación**, elige lo que debe ejecutar la aplicación cuando la verificación se complete correctamente.
+    - Cuando termines, toca **←** para guardar la configuración y volver a la pantalla de ajustes del hábito.
 
-Hay 2 opciones:
+    ## Métodos de verificación
 
-- **Marcar el hábito como completado:** cuando se acepta la verificación, Habitify marca el hábito por ti.
-- **Guardar la foto en las notas del hábito:** cuando se acepta una foto para la verificación, Habitify la guarda en la nota de ese hábito.
+    ### Verificar por ubicación
+
+    **Cómo configurarlo**
+
+    ![Ubicación de Habit Gate en Android 1](/images/HabitGate_Location_Android-1.png "Ubicación de Habit Gate en Android 1")
+
+    1. En **Habit Gate**, dentro de **Método de verificación**, selecciona **Verificar por ubicación**.
+    2. Toca **Elige una ubicación**.
+    3. Selecciona **Ubicación actual** o **busca el lugar** que debe ser válido para la verificación, como tu gimnasio o una biblioteca.
+    4. Establece la distancia. Indica lo cerca que debes estar para que el hábito cuente.
+    5. Toca ← para guardar y volver.
+
+    **Cómo verificarlo**
+
+    1. Ve al lugar marcado; debes encontrarte dentro de la distancia que hayas establecido.
+    2. Abre una aplicación o un sitio web bloqueado para acceder a la pantalla de bloqueo. Después, toca **Verificar**.
+    3. Si te encuentras dentro del área válida para la verificación, podrás tocar el botón **Verificar** de esta pantalla.<br />De lo contrario, el botón se desactivará y se mostrará la distancia entre tu ubicación y el área requerida.
+
+    <Frame>
+      <img
+        src="/images/Verify-by-Location.png"
+        alt="Verificar por ubicación"
+        title="Verificar por ubicación"
+      />
+    </Frame>
+
+    ### Verificar mediante una foto
+
+    **Cómo configurarlo**
+
+    ![Foto de Habit Gate en Android 1](/images/HabitGate_Photo_Android-1.png "Foto de Habit Gate en Android 1")
+
+    1. En **Habit Gate**, dentro de **Método de verificación**, selecciona **Verificar con fotos**.
+    2. Describe lo que debe mostrar la foto. Sé específico. «_Mis zapatillas de correr junto a la puerta_» funciona mejor que «_prueba de que he corrido_».
+    3. En **Requisitos de las fotos**, consulta las reglas obligatorias:
+       1. Hacer una foto nueva
+       2. Debe ser distinta de las fotos anteriores
+    4. Toca ← para guardar y volver.
+
+    **Cómo verificarlo**
+
+    1. Abre una aplicación o un sitio web bloqueado para acceder a la pantalla de bloqueo. Después, toca **Verificar**.
+    2. Haz una foto que coincida con tu descripción.
+    3. Espera a que la IA de Habitify compare la foto con la descripción:
+       1. Si la foto no cumple los requisitos, se mostrará el motivo. Puedes tocar **Hacer otra foto** y volver a intentarlo.
+       2. Si la foto cumple los requisitos, verás un ✔️ verde y podrás tocar **Continuar con [la aplicación o el sitio web bloqueado]** para utilizarlo.
+
+    ![Verificar mediante una foto en Android](/images/Verify-by-Photo_Android.png "Verificar mediante una foto en Android")
+
+    ### Verificar mediante el tiempo de pantalla
+
+    **Cómo configurarlo**
+
+    ![Tiempo de pantalla de Habit Gate en Android 1](/images/HabitGate_ScreenTime_Android-1.png "Tiempo de pantalla de Habit Gate en Android 1")
+
+    1. En **Habit Gate**, dentro de **Método de verificación**, selecciona **Verificar por tiempo de pantalla**.
+    2. Elige la aplicación que vas a utilizar, como Duolingo.
+    3. Establece el tiempo objetivo, por ejemplo, 30 minutos.
+    4. Toca ← para guardar y volver.
+
+    **Cómo verificarlo**
+
+    1. Abre la aplicación elegida y utilízala hasta alcanzar el tiempo objetivo.
+    2. Abre una aplicación o un sitio web bloqueado para acceder a la pantalla de bloqueo. Después, toca **Verificar**.
+    3. Si el tiempo de pantalla cumple el requisito, podrás tocar el botón **Verificar**. De lo contrario, el botón estará desactivado.
+
+    ![Verificar mediante el tiempo de pantalla 1](/images/Verify-by-Screen-Time-1.png "Verificar mediante el tiempo de pantalla 1")
+
+    ### Verificar mediante Health Connect
+
+    **Cómo configurarlo**
+
+    ![Health Connect de Habit Gate en Android](/images/HabitGate_HealthConnect_Android.png "Health Connect de Habit Gate en Android")
+
+    1. En **Habit Gate**, dentro de **Método de verificación**, selecciona **Verificar con Health Connect**.
+    2. En **Actividad objetivo**, elige la actividad que quieres registrar, como Pasos o Calorías quemadas.
+    3. En **Objetivos**, establece el valor que debes alcanzar, como 10 000 pasos u 800 kcal.
+    4. Toca ← para guardar y volver.
+
+    **Cómo verificarlo**
+
+    1. Realiza la actividad hasta alcanzar el objetivo. Los datos proceden de tu aplicación de salud.
+    2. Abre una aplicación o un sitio web bloqueado para acceder a la pantalla de bloqueo. Después, toca **Verificar**.
+    3. Puedes consultar rápidamente cuánto has realizado. La primera vez, es posible que se te pida permiso para acceder a Health Connect.
+    4. Si alcanzas el valor del objetivo, podrás tocar el botón **Verificar**. De lo contrario, el botón estará desactivado.
+
+    ![Verificar mediante datos de salud](/images/Verify-by-Health-data.png "Verificar mediante datos de salud")
+
+    ### Verificar mediante NFC
+
+    **Cómo configurarlo**
+
+    ![Configuración de la verificación NFC](/images/NFC-Verify-SetUp.png "Configuración de la verificación NFC")
+
+    1. En **Habit Gate**, dentro de **Método de verificación**, selecciona **Verificar por NFC**.
+    2. Toca **Escanea una etiqueta para vincular...**
+    3. Escanea la etiqueta NFC que quieres vincular con el hábito y escribe un mensaje breve. El mensaje aparecerá en la pantalla de bloqueo y puede ayudarte a recordar lo que debes hacer para eliminar el bloqueo.
+    4. Toca ← para guardar y volver.
+
+    **Cómo verificarlo**
+
+    1. Abre una aplicación o un sitio web bloqueado para acceder a la pantalla de bloqueo.
+    2. Toca **Verificar** y elige **NFC**.
+    3. Acerca el teléfono a la etiqueta vinculada.
+
+    ![Verificar mediante NFC](/images/Verify-by-NFC.png "Verificar mediante NFC")
+
+    ## Política de omisión
+
+    La política de omisión ofrece 3 niveles:
+
+    - **Fácil:** puedes abrir las aplicaciones bloqueadas en cualquier momento después de una confirmación rápida. No se necesita ninguna verificación.
+    - **Con fricción:** puedes abrir las aplicaciones bloqueadas durante un breve periodo después de que Habitify te pida confirmación. Después, se vuelven a bloquear.
+    - **Estricto:** las aplicaciones bloqueadas permanecen bloqueadas hasta que se verifica el hábito. No es posible omitir la verificación.
+
+    ![Política de omisión 1](/images/Bypass-Policy-1.png "Política de omisión 1")
+
+    ## Tras la verificación
+
+    Este ajuste controla qué otras acciones realiza Habitify cuando se acepta la verificación. Se ejecuta automáticamente, por lo que no necesitas hacer nada más cuando se abre el bloqueo.
+
+    Hay 2 opciones:
+
+    - **Marcar hábito como completado:** cuando se acepta la verificación, Habitify marca el hábito por ti.
+    - **Guardar fotos en las notas del hábito:** cuando se acepta una foto para la verificación, Habitify la guarda en la nota de ese hábito. Esta opción está disponible cuando activas la verificación mediante foto.
+  </Tab>
+</Tabs>
 
 ## Preguntas frecuentes
 

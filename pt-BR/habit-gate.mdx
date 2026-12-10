@@ -6,145 +6,282 @@ O Portal do hábito bloqueia os aplicativos e sites que você escolher até que 
 
 <iframe src="https://www.youtube.com/embed/6WWm0HKVGqs" title="YouTube video player" frameborder="0" className="w-full aspect-video rounded-xl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen />
 
-## Configuração rápida
+<Tabs>
+  <Tab title="iOS">
+    ## Configuração rápida
 
-Para configurar o portal para seu hábito:
+    Para configurar o portal para seu hábito:
 
-- Na tela de configurações detalhadas do hábito, toque em **Portal do hábito**.
-- Ative-o escolhendo a opção **Bloquear aplicativos e sites**.
-- Em **Aplicativos e sites**, adicione os aplicativos e/ou sites que devem ser bloqueados.
-- Escolha o método de verificação para confirmar a conclusão do hábito e desbloquear os aplicativos/sites.
-- Em **Política para ignorar**, escolha o nível de rigor do bloqueio e da verificação.
-- Em **Após a verificação**, escolha o que o aplicativo deverá executar quando a verificação for bem-sucedida.
-- Quando tudo estiver pronto, toque em **←** para salvar a configuração e voltar à tela de configurações do hábito.
+    - Na tela de configurações detalhadas do hábito, toque para abrir **Habit Gate**.
+    - Ative a chave de **Bloqueio de apps**.
+    - Em **Apps e sites a bloquear**, adicione os aplicativos e/ou sites que devem ser bloqueados.
+    - Em **Método de verificação**, ative um ou vários métodos usando a respectiva chave.
+    - Em **Política de desvio**, escolha o nível de rigor do bloqueio e da verificação.
+    - Em **Após a verificação**, ative a automação para marcar o hábito como concluído quando ele for verificado.
+    - Quando tudo estiver pronto, toque em ✓ para salvar a configuração e voltar à tela de configurações do hábito.
 
-## Métodos de verificação
+    ## Métodos de verificação
 
-### Verificar por localização
+    ### Verificar por localização
 
-**Como configurar**
+    **Como configurar**
 
-![Localização do Portal do hábito no Android 1](/images/HabitGate_Location_Android-1.png "Localização do Portal do hábito no Android 1")
+    ![Localização do Portal do hábito](/images/habitgate-location.png "Localização do Portal do hábito")
 
-1. Em **Portal do hábito**, na seção **Método de verificação**, selecione **Verificar por localização**.
-2. Toque em **Escolher uma localização**.
-3. Selecione **Localização atual** ou **pesquise o lugar** que deverá ser aceito na verificação, como sua academia ou biblioteca.
-4. Defina a distância. Ela determina o quanto você precisa estar próximo para o hábito ser contabilizado.
-5. Toque em ← para salvar e voltar.
+    1. Em **Habit Gate**, na seção **Método de verificação**, ative **Localização**.
+    2. Toque em **Escolha uma localização**.
+    3. Selecione **Localização atual** ou **pesquise o lugar** que deverá ser aceito na verificação, como sua academia ou biblioteca.
+    4. Defina a distância. Ela determina o quanto você precisa estar próximo para o hábito ser contabilizado.
+    5. Toque em ✓ para salvar e voltar.
 
-**Como verificar**
+    **Como verificar**
 
-1. Vá até o local fixado; você precisa estar dentro da distância definida.
-2. Abra um aplicativo ou site bloqueado para acessar a tela de bloqueio. Em seguida, toque em **Verificar**.
-3. Se estiver dentro da área aceita para a verificação, você poderá tocar no botão **Verificar** nessa tela. <br />Caso contrário, o botão ficará desativado, e a tela mostrará a distância entre sua localização e a área exigida.
+    1. Vá até o local fixado; você precisa estar dentro da distância definida.
+    2. Abra um aplicativo ou site bloqueado para acessar a tela de bloqueio. Em seguida, toque em **Verificar**.
+    3. Na próxima tela, sua localização será verificada. Se estiver dentro da área aceita para a verificação, você poderá tocar no botão **Verificar** nessa tela.
+    4. Quando aparecer como verificado, toque no botão ✓ na parte inferior para acessar o aplicativo ou site.
 
-<Frame>
-  <img
-    src="/images/Verify-by-Location.png"
-    alt="Verificar por localização"
-    title="Verificar por localização"
-  />
-</Frame>
+    ### Verificar por foto
 
-### Verificar por foto
+    **Como configurar**
 
-**Como configurar**
+    ![Foto do Portal do hábito](/images/habitgate-photo.png "Foto do Portal do hábito")
 
-![Foto do Portal do hábito no Android 1](/images/HabitGate_Photo_Android-1.png "Foto do Portal do hábito no Android 1")
+    1. Em **Habit Gate**, na seção **Método de verificação**, ative **Foto**.<br />Sua foto será analisada pelo nosso agente de IA. Por isso, na primeira vez que você ativar este método, o aplicativo pedirá permissão de acesso à IA. Escolha **Permitir e continuar**.
+    2. Descreva o que a foto deve mostrar. Seja específico. “_Meus tênis de corrida na porta de entrada_” funciona melhor do que “_prova de que corri_”.
+    3. Em **Requisitos das fotos**, veja as regras exigidas:
+       1. Tirar uma nova foto
+       2. Deve ser diferente das fotos anteriores
+    4. Toque em ✓ para salvar e voltar.
 
-1. Em **Portal do hábito**, na seção **Método de verificação**, selecione **Verificar por foto**.
-2. Descreva o que a foto deve mostrar. Seja específico. “_Meus tênis de corrida na porta de entrada_” funciona melhor do que “_prova de que corri_”.
-3. Se desejar, ative as regras:
-   1. Tirar uma nova foto
-   2. Deve ser diferente das fotos anteriores
-4. Toque em ← para salvar e voltar.
+    **Como verificar**
 
-**Como verificar**
+    1. Abra um aplicativo ou site bloqueado para acessar a tela de bloqueio. Em seguida, toque em **Verificar**.
+    2. Tire uma foto que corresponda à descrição.
+    3. Aguarde enquanto a IA do Habitify compara a foto com sua descrição:
+       1. se a foto não for aceita, um motivo será informado. Você poderá tocar em **Tirar outra foto** e tentar novamente;
+       2. se a foto for aceita, você verá um ✔️ verde.
+    4. Toque no botão ✓ na parte inferior para acessar o aplicativo ou site.
 
-1. Abra um aplicativo ou site bloqueado para acessar a tela de bloqueio. Em seguida, toque em **Verificar**.
-3. Tire uma foto que corresponda à descrição.
-4. Aguarde enquanto a IA do Habitify compara a foto com sua descrição:
-   1. se a foto não for aceita, um motivo será informado. Você poderá tocar em **Tirar outra foto** e tentar novamente;
-   2. se a foto for aceita, você verá um ✔️ verde e poderá tocar em **Continuar com [o aplicativo/site bloqueado]** para usá-lo.
+    ### Verificar por tempo de tela
 
-![Verificar por foto no Android](/images/Verify-by-Photo_Android.png "Verificar por foto no Android")
+    **Como configurar**
 
-### Verificar por Tempo de Uso
+    ![Tempo de tela do Portal do hábito](/images/habitgate-screentime.png "Tempo de tela do Portal do hábito")
 
-**Como configurar**
+    1. Em **Habit Gate**, na seção **Método de verificação**, ative **Tempo de tela**.
+    2. Escolha o aplicativo cujo tempo de tela você vai acompanhar.
+    3. Defina o tempo desejado.
+    4. Toque em ✓ para salvar e voltar.
 
-![Tempo de Uso do Portal do hábito no Android 1](/images/HabitGate_ScreenTime_Android-1.png "Tempo de Uso do Portal do hábito no Android 1")
+    **Como verificar**
 
-1. Em **Portal do hábito**, na seção **Método de verificação**, selecione **Verificar por Tempo de Uso**.
-2. Escolha o aplicativo que você usará, como o Duolingo.
-3. Defina o tempo desejado, como 30 minutos.
-4. Toque em ← para salvar e voltar.
+    1. Abra o aplicativo escolhido e use-o até atingir o tempo desejado.
+    2. Abra um aplicativo ou site bloqueado para acessar a tela de bloqueio. Em seguida, toque em **Verificar**.
+    3. Na próxima tela, você poderá ver se atingiu o tempo desejado ou quanto ainda falta para atingi-lo.
+    4. Se o tempo de tela atender ao requisito, você poderá tocar no botão **Verificar**. Caso contrário, o botão ficará desativado.
+    5. Quando aparecer como verificado, toque no botão ✓ na parte inferior para acessar o aplicativo ou site.
 
-**Como verificar**
+    ### Verificar pelo Apple Health
 
-1. Abra o aplicativo escolhido e use-o até atingir o tempo desejado.
-2. Abra um aplicativo ou site bloqueado para acessar a tela de bloqueio. Em seguida, toque em **Verificar**.
-3. Se o tempo de uso atender ao requisito, você poderá tocar no botão **Verificar**. Caso contrário, o botão ficará desativado.
+    **Como configurar**
 
-![Verificar por Tempo de Uso 1](/images/Verify-by-Screen-Time-1.png "Verificar por Tempo de Uso 1")
+    ![Saúde do Portal do hábito](/images/habitgate-health.png "Saúde do Portal do hábito")
 
-### Verificar pelo Health Connect
+    1. Em **Habit Gate**, na seção **Método de verificação**, ative **Saúde**.
+    2. Em **Atividade alvo**, escolha a atividade que deseja acompanhar.
+    3. Em **Metas**, defina o valor a atingir.
+    4. Toque em ✓ para salvar e voltar.
 
-**Como configurar**
+    **Como verificar**
 
-![Health Connect do Portal do hábito no Android](/images/HabitGate_HealthConnect_Android.png "Health Connect do Portal do hábito no Android")
+    1. Realize a atividade até atingir a meta. Os dados são obtidos do seu aplicativo de saúde.
+    2. Abra um aplicativo ou site bloqueado para acessar a tela de bloqueio. Em seguida, toque em **Verificar**.
+    3. Na próxima tela, você poderá ver se atingiu a meta ou quanto ainda falta para atingi-la.
+    4. Se tiver atingido a meta, você poderá tocar no botão **Verificar**. Caso contrário, o botão ficará desativado.
+    5. Quando aparecer como verificado, toque no botão ✓ na parte inferior para acessar o aplicativo ou site.
 
-1. Em **Portal do hábito**, na seção **Método de verificação**, selecione **Verificar pelo Health Connect**.
-2. Em **Atividade desejada**, escolha a atividade que deseja acompanhar, como Passos ou Calorias queimadas.
-3. Em **Metas**, defina o valor a atingir, como 10.000 passos ou 800 kcal.
-4. Toque em ← para salvar e voltar.
+    ### Verificar por NFC
 
-**Como verificar**
+    **Como configurar**
 
-1. Realize a atividade até atingir a meta. Os dados são obtidos do seu aplicativo de saúde.
-2. Abra um aplicativo ou site bloqueado para acessar a tela de bloqueio. Em seguida, toque em **Verificar**.
-4. Você poderá consultar rapidamente o quanto já realizou. Na primeira vez, talvez seja necessário conceder permissão de acesso ao Health Connect.
-5. Se tiver atingido o valor da meta, você poderá tocar no botão **Verificar**. Caso contrário, o botão ficará desativado.
+    ![NFC do Portal do hábito](/images/habitgate-nfc.png "NFC do Portal do hábito")
 
-![Verificar por dados de saúde](/images/Verify-by-Health-data.png "Verificar por dados de saúde")
+    1. Em **Habit Gate**, na seção **Método de verificação**, ative **NFC**.
+    2. Toque em **Escaneie uma tag para vincular...**
+    3. Escaneie a etiqueta NFC que deseja vincular ao hábito e deixe uma mensagem curta. Ela aparecerá na tela de bloqueio e poderá ajudar você a lembrar o que precisa fazer para remover o bloqueio.
+    4. Toque em ✓ para salvar e voltar.
 
-### Verificar por NFC
+    **Como verificar**
 
-**Como configurar**
+    1. Abra um aplicativo ou site bloqueado para acessar a tela de bloqueio.
+    2. Toque em **Verificar**.
+    3. Aproxime o telefone da etiqueta vinculada.
+    4. Quando aparecer como verificado, toque no botão ✓ na parte inferior para acessar o aplicativo ou site.
 
-![Configuração da verificação por NFC](/images/NFC-Verify-SetUp.png "Configuração da verificação por NFC")
+    ## Política de desvio
 
-1. Em **Portal do hábito**, na seção **Método de verificação**, selecione **Verificar por NFC**.
-2. Toque em **Escanear uma etiqueta para vincular...**
-3. Escaneie a etiqueta NFC que deseja vincular ao hábito e deixe uma mensagem curta. Ela aparecerá na tela de bloqueio e poderá ajudar você a lembrar o que precisa fazer para remover o bloqueio.
-4. Toque em ← para salvar e voltar.
+    ![Política de desvio do Portal do hábito](/images/habitgate-bypasspolicy.png "Política de desvio do Portal do hábito")
 
-**Como verificar**
+    A política de desvio oferece três opções de nível:
 
-1. Abra um aplicativo ou site bloqueado para acessar a tela de bloqueio.
-2. Toque em **Verificar** e escolha **NFC**.
-3. Aproxime o telefone da etiqueta vinculada.
+    - **Fácil:** na tela de bloqueio, além do botão **Verificar hábito**, você também tem o botão **Precisa de acesso?**, que concede 15 minutos de acesso antes de exigir a verificação.
+    - **Atrito:** na tela de bloqueio, além do botão **Verificar hábito**, você também tem o botão **Precisa de acesso?**, que permite desviar do bloqueio marcando o hábito como concluído, pulado ou falhado no aplicativo.
+    - **Rigoroso:** na tela de bloqueio, você tem apenas o botão **Verificar hábito**. Não há como ignorar a verificação.
 
-![Verificar por NFC](/images/Verify-by-NFC.png "Verificar por NFC")
+    ## Após a verificação
 
-## Política para ignorar
+    Esta configuração controla o que mais o Habitify fará no momento em que sua verificação for aceita. A ação é executada automaticamente; assim, você não precisa fazer nada além disso depois que o portal for aberto.
 
-A política para ignorar oferece três opções de nível:
+    ![Após a verificação do Portal do hábito](/images/habitgate-afterverification.png "Após a verificação do Portal do hábito")
 
-- **Fácil:** você pode abrir os aplicativos bloqueados a qualquer momento após uma confirmação rápida. Nenhuma verificação é necessária.
-- **Com obstáculo:** você pode abrir os aplicativos bloqueados por pouco tempo depois que o Habitify solicitar uma confirmação. Em seguida, eles serão bloqueados novamente.
-- **Rigorosa:** os aplicativos permanecem bloqueados até que o hábito seja verificado. Não há como ignorar a verificação.
+    Há duas opções:
 
-![Política para ignorar 1](/images/Bypass-Policy-1.png "Política para ignorar 1")
+    - **Marcar hábito como concluído:** quando sua verificação for aceita, o Habitify marcará o hábito como concluído para você.
+    - **Salvar fotos nas notas do hábito:** quando uma foto for aceita na verificação, o Habitify a salvará na Nota desse hábito. Esta opção está disponível quando você ativa a verificação por foto.
+  </Tab>
+  <Tab title="Android">
+    ## Configuração rápida
 
-## Após a verificação
+    Para configurar o portal para seu hábito:
 
-Esta configuração controla o que mais o Habitify fará no momento em que sua verificação for aceita. A ação é executada automaticamente; assim, você não precisa fazer nada além disso depois que o portal for aberto.
+    - Na tela de configurações detalhadas do hábito, toque em **Habit Gate**.
+    - Ative-o escolhendo a opção **Bloquear apps e sites**.
+    - Em **Apps e sites**, adicione os aplicativos e/ou sites que devem ser bloqueados.
+    - Escolha o método de verificação para confirmar a conclusão do hábito e desbloquear os aplicativos/sites.
+    - Em **Política de desvio**, escolha o nível de rigor do bloqueio e da verificação.
+    - Em **Após a verificação**, escolha o que o aplicativo deverá executar quando a verificação for bem-sucedida.
+    - Quando tudo estiver pronto, toque em **←** para salvar a configuração e voltar à tela de configurações do hábito.
 
-Há duas opções:
+    ## Métodos de verificação
 
-- **Marcar o hábito como concluído:** quando sua verificação for aceita, o Habitify marcará o hábito como concluído para você.
-- **Salvar a foto nas notas do hábito:** quando uma foto for aceita na verificação, o Habitify a salvará na Nota desse hábito.
+    ### Verificar por localização
+
+    **Como configurar**
+
+    ![Localização do Portal do hábito no Android 1](/images/HabitGate_Location_Android-1.png "Localização do Portal do hábito no Android 1")
+
+    1. Em **Habit Gate**, na seção **Método de verificação**, selecione **Verificar por localização**.
+    2. Toque em **Escolha uma localização**.
+    3. Selecione **Localização Atual** ou **pesquise o lugar** que deverá ser aceito na verificação, como sua academia ou biblioteca.
+    4. Defina a distância. Ela determina o quanto você precisa estar próximo para o hábito ser contabilizado.
+    5. Toque em ← para salvar e voltar.
+
+    **Como verificar**
+
+    1. Vá até o local fixado; você precisa estar dentro da distância definida.
+    2. Abra um aplicativo ou site bloqueado para acessar a tela de bloqueio. Em seguida, toque em **Verificar**.
+    3. Se estiver dentro da área aceita para a verificação, você poderá tocar no botão **Verificar** nessa tela. <br />Caso contrário, o botão ficará desativado, e a tela mostrará a distância entre sua localização e a área exigida.
+
+    <Frame>
+      <img
+        src="/images/Verify-by-Location.png"
+        alt="Verificar por localização"
+        title="Verificar por localização"
+      />
+    </Frame>
+
+    ### Verificar por foto
+
+    **Como configurar**
+
+    ![Foto do Portal do hábito no Android 1](/images/HabitGate_Photo_Android-1.png "Foto do Portal do hábito no Android 1")
+
+    1. Em **Habit Gate**, na seção **Método de verificação**, selecione **Verificar por fotos**.
+    2. Descreva o que a foto deve mostrar. Seja específico. “_Meus tênis de corrida na porta de entrada_” funciona melhor do que “_prova de que corri_”.
+    3. Em **Requisitos das fotos**, veja as regras exigidas:
+       1. Tirar uma nova foto
+       2. Deve ser diferente das fotos anteriores
+    4. Toque em ← para salvar e voltar.
+
+    **Como verificar**
+
+    1. Abra um aplicativo ou site bloqueado para acessar a tela de bloqueio. Em seguida, toque em **Verificar**.
+    2. Tire uma foto que corresponda à descrição.
+    3. Aguarde enquanto a IA do Habitify compara a foto com sua descrição:
+       1. se a foto não for aceita, um motivo será informado. Você poderá tocar em **Tirar outra foto** e tentar novamente;
+       2. se a foto for aceita, você verá um ✔️ verde e poderá tocar em **Continuar com [o aplicativo/site bloqueado]** para usá-lo.
+
+    ![Verificar por foto no Android](/images/Verify-by-Photo_Android.png "Verificar por foto no Android")
+
+    ### Verificar por tempo de tela
+
+    **Como configurar**
+
+    ![Tempo de tela do Portal do hábito no Android 1](/images/HabitGate_ScreenTime_Android-1.png "Tempo de tela do Portal do hábito no Android 1")
+
+    1. Em **Habit Gate**, na seção **Método de verificação**, selecione **Verificar por tempo de tela**.
+    2. Escolha o aplicativo que você usará, como o Duolingo.
+    3. Defina o tempo desejado, como 30 minutos.
+    4. Toque em ← para salvar e voltar.
+
+    **Como verificar**
+
+    1. Abra o aplicativo escolhido e use-o até atingir o tempo desejado.
+    2. Abra um aplicativo ou site bloqueado para acessar a tela de bloqueio. Em seguida, toque em **Verificar**.
+    3. Se o tempo de tela atender ao requisito, você poderá tocar no botão **Verificar**. Caso contrário, o botão ficará desativado.
+
+    ![Verificar por tempo de tela 1](/images/Verify-by-Screen-Time-1.png "Verificar por tempo de tela 1")
+
+    ### Verificar pelo Health Connect
+
+    **Como configurar**
+
+    ![Health Connect do Portal do hábito no Android](/images/HabitGate_HealthConnect_Android.png "Health Connect do Portal do hábito no Android")
+
+    1. Em **Habit Gate**, na seção **Método de verificação**, selecione **Verificar pelo Health Connect**.
+    2. Em **Atividade alvo**, escolha a atividade que deseja acompanhar, como Passos ou Calorias queimadas.
+    3. Em **Metas**, defina o valor a atingir, como 10.000 passos ou 800 kcal.
+    4. Toque em ← para salvar e voltar.
+
+    **Como verificar**
+
+    1. Realize a atividade até atingir a meta. Os dados são obtidos do seu aplicativo de saúde.
+    2. Abra um aplicativo ou site bloqueado para acessar a tela de bloqueio. Em seguida, toque em **Verificar**.
+    3. Você poderá consultar rapidamente o quanto já realizou. Na primeira vez, talvez seja necessário conceder permissão de acesso ao Health Connect.
+    4. Se tiver atingido o valor da meta, você poderá tocar no botão **Verificar**. Caso contrário, o botão ficará desativado.
+
+    ![Verificar por dados de saúde](/images/Verify-by-Health-data.png "Verificar por dados de saúde")
+
+    ### Verificar por NFC
+
+    **Como configurar**
+
+    ![Configuração da verificação por NFC](/images/NFC-Verify-SetUp.png "Configuração da verificação por NFC")
+
+    1. Em **Habit Gate**, na seção **Método de verificação**, selecione **Verificar por NFC**.
+    2. Toque em **Escaneie uma tag para vincular...**
+    3. Escaneie a etiqueta NFC que deseja vincular ao hábito e deixe uma mensagem curta. Ela aparecerá na tela de bloqueio e poderá ajudar você a lembrar o que precisa fazer para remover o bloqueio.
+    4. Toque em ← para salvar e voltar.
+
+    **Como verificar**
+
+    1. Abra um aplicativo ou site bloqueado para acessar a tela de bloqueio.
+    2. Toque em **Verificar** e escolha **NFC**.
+    3. Aproxime o telefone da etiqueta vinculada.
+
+    ![Verificar por NFC](/images/Verify-by-NFC.png "Verificar por NFC")
+
+    ## Política de desvio
+
+    A política de desvio oferece três opções de nível:
+
+    - **Fácil:** você pode abrir os aplicativos bloqueados a qualquer momento após uma confirmação rápida. Nenhuma verificação é necessária.
+    - **Atrito:** você pode abrir os aplicativos bloqueados por pouco tempo depois que o Habitify solicitar uma confirmação. Em seguida, eles serão bloqueados novamente.
+    - **Rigoroso:** os aplicativos permanecem bloqueados até que o hábito seja verificado. Não há como ignorar a verificação.
+
+    ![Política de desvio 1](/images/Bypass-Policy-1.png "Política de desvio 1")
+
+    ## Após a verificação
+
+    Esta configuração controla o que mais o Habitify fará no momento em que sua verificação for aceita. A ação é executada automaticamente; assim, você não precisa fazer nada além disso depois que o portal for aberto.
+
+    Há duas opções:
+
+    - **Marcar hábito como concluído:** quando sua verificação for aceita, o Habitify marcará o hábito como concluído para você.
+    - **Salvar fotos nas notas do hábito:** quando uma foto for aceita na verificação, o Habitify a salvará na Nota desse hábito. Esta opção está disponível quando você ativa a verificação por foto.
+  </Tab>
+</Tabs>
 
 ## Perguntas frequentes
 
@@ -157,5 +294,5 @@ Há duas opções:
 </Accordion>
 
 <Accordion title="**Se eu ativar vários métodos de verificação, qual será exibido primeiro?**">
-  O Habitify os exibe em uma ordem fixa: Localização, Foto, Tempo de Uso, Health Connect e NFC. Não é possível reordená-los, mas você pode alternar entre os métodos de verificação escolhendo "Outras formas de verificar" na tela de bloqueio.
+  O Habitify os exibe em uma ordem fixa: Localização, Foto, Tempo de tela, Health Connect e NFC. Não é possível reordená-los, mas você pode alternar entre os métodos de verificação escolhendo "Outras formas de verificar" na tela de bloqueio.
 </Accordion>
